@@ -7,6 +7,8 @@ from django.conf import settings
 logger = logging.getLogger(__name__)
 
 HUBSPOT_API_BASE_URL = "https://api.hubapi.com"
+HUBSPOT_ENQUIRY_SOURCE_PROPERTY = "enquiry_source"
+HUBSPOT_DEFAULT_ENQUIRY_SOURCE = "Website"
 _session = requests.Session()
 
 
@@ -87,6 +89,9 @@ def create_contact(contact_data: dict, token: str) -> dict | None:
         properties["phone"] = contact_data["phone"].strip()
     
     properties["hs_lead_status"] = "NEW"
+    properties[HUBSPOT_ENQUIRY_SOURCE_PROPERTY] = (
+        contact_data.get("enquiry_source") or HUBSPOT_DEFAULT_ENQUIRY_SOURCE
+    )
 
     payload = {"properties": properties}
 
@@ -226,6 +231,7 @@ def sync_contact_to_hubspot(contact_message) -> dict:
         "first_name": getattr(contact_message, "first_name", ""),
         "last_name": getattr(contact_message, "last_name", ""),
         "phone": getattr(contact_message, "phone", ""),
+        "enquiry_source": HUBSPOT_DEFAULT_ENQUIRY_SOURCE,
     }
 
     try:
