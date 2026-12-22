@@ -53,6 +53,15 @@
         "twitter_title": "Our Products | Tecnolynx",
         "twitter_description": "Discover the innovative products and ERP solutions built by Tecnolynx to streamline your business operations."
     },
+    "/products/txg-erp/": {
+        "title": "TxG ERP | Dedicated Manufacturing, Distribution & Indian GST ERP by Tecnolynx",
+        "description": "TxG ERP by Tecnolynx connects procurement, inventory, BOM & job-work manufacturing, live GPS field sales tracking, CRM, D2C & B2B distribution, and double-entry Indian GST accounting in a dedicated single-tenant cloud with a one-time license + AMC.",
+        "keywords": "TxG ERP, Tecnolynx ERP, Indian manufacturing ERP, distribution ERP India, GST native ERP, GSTR-1 GSTR-2B ITC-04 ERP, live GPS sales rep tracking app, BOM job-work manufacturing ERP, dedicated single-tenant cloud ERP, one-time license ERP India",
+        "og_title": "TxG ERP | One Connected ERP for Indian Manufacturing & Distribution",
+        "og_description": "Replace disconnected spreadsheets and untracked field reps with TxG ERP. Procurement, BOM manufacturing, live GPS field sales, D2C & B2B distribution, and Indian GST accounting on a dedicated single-tenant cloud.",
+        "twitter_title": "TxG ERP | Manufacturing, Field Sales & Indian GST ERP",
+        "twitter_description": "Dedicated single-tenant ERP for Indian manufacturing and distribution: BOM & job-work, live GPS sales-rep tracking, D2C & B2B inventory, and Indian GST accounting. One-time license + AMC."
+    },
     "/technologies/": {
         "title": "Technologies We Use | Tecnolynx",
         "description": "We leverage the latest technologies like Python, Django, React, AI/ML, and cloud platforms to build scalable solutions.",

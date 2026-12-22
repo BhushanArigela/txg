@@ -32,6 +32,9 @@ class ServicesView(TemplateView):
 class ProductsView(TemplateView):
     template_name = "master/products.html"
 
+class TxgErpView(TemplateView):
+    template_name = "master/txg_erp.html"
+
 class TechnologiesView(TemplateView):
     template_name = "master/technologies.html"
 

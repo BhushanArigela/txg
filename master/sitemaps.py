@@ -10,6 +10,7 @@ class StaticViewSitemap(Sitemap):
         'master:home': (1.0, 'weekly'),
         'master:services': (0.9, 'weekly'),
         'master:products': (0.9, 'weekly'),
+        'master:txg_erp': (0.9, 'weekly'),
         'master:industries': (0.9, 'weekly'),
         'master:technologies': (0.9, 'weekly'),
         'master:portfolio': (0.8, 'monthly'),

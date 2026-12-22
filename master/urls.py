@@ -1,6 +1,6 @@
 from django.urls import path
 from django.contrib.sitemaps.views import sitemap
-from .views import HomeView, AboutView, IndustriesView, ServicesView, ProductsView, TechnologiesView, PortfolioView, ContactView, PrivacyPolicyView, RobotsTxtView, LLMTxtView, SitemapView, submit_contact_form
+from .views import HomeView, AboutView, IndustriesView, ServicesView, ProductsView, TxgErpView, TechnologiesView, PortfolioView, ContactView, PrivacyPolicyView, RobotsTxtView, LLMTxtView, SitemapView, submit_contact_form
 from .sitemaps import StaticViewSitemap
 
 app_name = 'master'
@@ -15,6 +15,7 @@ urlpatterns = [
     path('industries/', IndustriesView.as_view(), name='industries'),
     path('services/', ServicesView.as_view(), name='services'),
     path('products/', ProductsView.as_view(), name='products'),
+    path('products/txg-erp/', TxgErpView.as_view(), name='txg_erp'),
     path('technologies/', TechnologiesView.as_view(), name='technologies'),
     path('portfolio/', PortfolioView.as_view(), name='portfolio'),
     path('contact/', ContactView.as_view(), name='contact'),

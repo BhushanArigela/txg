@@ -1,0 +1,1575 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block canonical %}<link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}">{% endblock %}
+{% block og_type %}product{% endblock %}
+{% block og_url %}{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}{% endblock %}
+{% block og_image %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'img/desktop.webp' %}">
+<meta property="og:image:alt" content="TxG ERP DashboardHub desktop view showing real-time manufacturing, inventory, and sales rep tracking">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+{% endblock %}
+{% block twitter_image %}
+<meta name="twitter:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'img/desktop.webp' %}">
+<meta name="twitter:image:alt" content="TxG ERP DashboardHub desktop view showing real-time manufacturing, inventory, and sales rep tracking">
+{% endblock %}
+
+{% block structured_data %}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "WebPage",
+            "@id": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}#webpage",
+            "url": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}",
+            "name": "TxG ERP | Dedicated Manufacturing, Distribution & Indian GST ERP by Tecnolynx",
+            "description": "Dedicated ERP built for Indian manufacturing and distribution. Connects procurement, inventory, BOM and job-work manufacturing, live GPS field sales tracking, CRM, D2C e-commerce, B2B distribution, and double-entry Indian GST accounting on a dedicated single-tenant cloud.",
+            "inLanguage": "en-IN",
+            "isPartOf": {
+                "@type": "WebSite",
+                "name": "Tecnolynx",
+                "url": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:home' %}"
+            },
+            "about": {
+                "@id": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}#software"
+            },
+            "mainEntity": {
+                "@id": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}#software"
+            },
+            "breadcrumb": {
+                "@id": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}#breadcrumb"
+            },
+            "speakable": {
+                "@type": "SpeakableSpecification",
+                "cssSelector": [
+                    "#txg-erp-hero h1",
+                    "#txg-erp-hero p",
+                    "#operational-disconnect h2",
+                    "#deployment-scope h2"
+                ]
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}#breadcrumb",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:home' %}"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Products",
+                    "item": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:products' %}"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "TxG ERP",
+                    "item": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}"
+                }
+            ]
+        },
+        {
+            "@type": "SoftwareApplication",
+            "@id": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}#software",
+            "name": "TxG ERP",
+            "alternateName": ["TXG ERP", "Tecnolynx TxG ERP"],
+            "url": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "Enterprise Resource Planning (ERP)",
+            "operatingSystem": "Web, Dedicated Single-Tenant Cloud, Mobile App",
+            "inLanguage": "en-IN",
+            "description": "TxG ERP is a dedicated single-tenant ERP platform built by Tecnolynx for Indian manufacturing and distribution businesses. It unifies procurement, multi-warehouse inventory, multi-level BOM and job-work manufacturing, quality control and batch costing, live GPS field sales-rep tracking, CRM, D2C e-commerce, B2B distribution, and double-entry Indian GST accounting.",
+            "image": "{{ request.scheme }}://{{ request.get_host }}{% static 'img/desktop.webp' %}",
+            "screenshot": [
+                {
+                    "@type": "ImageObject",
+                    "url": "{{ request.scheme }}://{{ request.get_host }}{% static 'img/desktop.webp' %}",
+                    "caption": "TxG ERP DashboardHub desktop view showing real-time manufacturing, inventory, and sales rep tracking"
+                },
+                {
+                    "@type": "ImageObject",
+                    "url": "{{ request.scheme }}://{{ request.get_host }}{% static 'img/manufacturing.webp' %}",
+                    "caption": "TxG ERP Manufacturing Production Orders, BOM, Job-Work Challan, and Batch Costing"
+                },
+                {
+                    "@type": "ImageObject",
+                    "url": "{{ request.scheme }}://{{ request.get_host }}{% static 'img/accounts.webp' %}",
+                    "caption": "TxG ERP Operational Accounting and Indian GST Reconciliation"
+                },
+                {
+                    "@type": "ImageObject",
+                    "url": "{{ request.scheme }}://{{ request.get_host }}{% static 'img/crm.webp' %}",
+                    "caption": "TxG ERP CRM Lead Pipeline and Follow-Up Activity Timeline"
+                },
+                {
+                    "@type": "ImageObject",
+                    "url": "{{ request.scheme }}://{{ request.get_host }}{% static 'img/ecom.webp' %}",
+                    "caption": "TxG ERP D2C Storefront and B2B Distribution powered by live warehouse inventory"
+                }
+            ],
+            "audience": {
+                "@type": "BusinessAudience",
+                "audienceType": "Indian Manufacturing and Distribution Businesses",
+                "geographicArea": {
+                    "@type": "Country",
+                    "name": "India"
+                }
+            },
+            "featureList": [
+                "Procurement: Material indents, vendor quotes, purchase orders, and rate contracts",
+                "Inventory & Warehousing: GRN and gate entry, raw-material lot and batch tracking, bin cards, and multi-warehouse visibility",
+                "Manufacturing & Quality: Multi-level BOM, MRP run, material reservation, production work orders, work centres, in-house and outsourced job-work challans, WIP tracking, QC checklists, scrap and rework, and batch costing",
+                "Field Sales & Mobile Operations: Live GPS sales-rep tracking and check-in, nearby outlet discovery, on-site retailer onboarding and visit reports, and checked-in B2B order submission",
+                "Operational Accounting & Indian GST: Double-entry general ledger and journals, Day Book, stock valuations, P&L, Trial Balance, Balance Sheet, GSTR-1 export (JSON, Excel, CSV), GSTR-2B reconciliation, Rule 37 / 37A ITC tracking, and Job-Work ITC-04 support",
+                "CRM: Lead capture, clear ownership, follow-up activity timeline, and on-site visit scheduling",
+                "D2C E-Commerce & B2B Distribution: Live-stock D2C storefront (OTP login, cart, wishlist, promo codes, wallet, returns and exchanges) alongside B2B distributor and retailer onboarding, custom price cards, distributor stock, shipment receipts, and credit-ledger payment allocation",
+                "Deployment & Governance: Dedicated single-tenant cloud instance and isolated database, role-based access control (RBAC), and complete system audit logs"
+            ],
+            "offers": {
+                "@type": "Offer",
+                "name": "One-Time License + Annual Maintenance (AMC)",
+                "description": "One-time software license with Annual Maintenance (AMC) for ongoing technical support, updates, and dedicated single-tenant cloud upkeep, scoped to modules, branches, and workflows without compounding per-user monthly subscription fees.",
+                "priceCurrency": "INR",
+                "availability": "https://schema.org/InStock",
+                "url": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:contact' %}?source=txg_erp#contact-hub"
+            },
+            "provider": {
+                "@type": "Organization",
+                "name": "Tecnolynx",
+                "legalName": "TecnolynxGlobal Services",
+                "url": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:home' %}"
+            },
+            "creator": {
+                "@type": "Organization",
+                "name": "Tecnolynx",
+                "url": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:home' %}"
+            }
+        },
+        {
+            "@type": "ItemList",
+            "@id": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}#lifecycle",
+            "name": "TxG ERP 7-Stage Operational Lifecycle",
+            "description": "End-to-end connected workflow in TxG ERP from raw material procurement to financial balance sheet.",
+            "numberOfItems": 7,
+            "itemListOrder": "https://schema.org/ItemListOrderAscending",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Plan & Procure",
+                    "description": "Raise material indents from reorder thresholds and BOM shortages, and issue approved vendor purchase orders and rate contracts."
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Store & Track",
+                    "description": "Record inward GRNs against POs, assign raw-material lot numbers, and maintain live bin-card balances across warehouses."
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Plan Production",
+                    "description": "Convert customer orders or stock targets into multi-level BOMs, run MRP material availability checks, reserve lots, and schedule work orders."
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Manufacture",
+                    "description": "Execute in-house work orders and outsourced job-work challans across factory work centres with live WIP visibility."
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 5,
+                    "name": "Inspect & Cost",
+                    "description": "Run QC checklists on finished batches, record scrap or rework, and roll up actual material, labour, and overhead batch costs."
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 6,
+                    "name": "Sell & Fulfil",
+                    "description": "Manage field sales orders and mobile check-ins, allocate finished stock, and generate e-way bills, delivery challans, and GST tax invoices."
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 7,
+                    "name": "Account & Report",
+                    "description": "Automatically post operational transactions into double-entry GL, AR and AP ledgers, balance sheet, P&L, and GST returns including GSTR-1 and GSTR-3B."
+                }
+            ]
+        }
+    ]
+}
+</script>
+{% endblock %}
+
+{% block content %}
+<!-- =========================================================================
+     HERO SECTION: WIDE TOP-DOWN EDITORIAL LAYOUT
+   ========================================================================= -->
+<section id="txg-erp-hero" class="relative bg-white pt-28 sm:pt-32 lg:pt-32 pb-16 sm:pb-24 border-b border-slate-200/80 overflow-x-clip">
+    <!-- Upper Band: Centered Editorial Typography, Breadcrumb & CTA -->
+    <div class="mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
+        <div class="mx-auto max-w-[880px] text-center">
+            
+
+            <!-- Main Headline -->
+            <h1 class="text-3xl sm:text-5xl lg:text-[3rem] font-extrabold tracking-[-0.025em] text-slate-900 leading-[1.1]">
+               Raw Materials to Customer Orders.
+                <span class="block text-[#075da2] mt-1">One Connected ERP.</span>
+            </h1>
+
+            <!-- Subheadline (2 lines max, muted dark gray) -->
+            <p class="mt-5 sm:mt-6 mx-auto text-base sm:text-lg lg:text-[1.125rem] font-normal leading-relaxed text-slate-600 max-w-[62ch]">
+                Replace disconnected spreadsheets, untracked field reps, and fragmented reports with a dedicated ERP built for Indian manufacturing and distribution.
+            </p>
+
+            <!-- Primary Action Button -->
+            <div class="mt-7 sm:mt-8 flex flex-wrap items-center justify-center gap-4">
+                <a href="{% url 'master:contact' %}?source=txg_erp#contact-hub"
+                   class="inline-flex items-center justify-center min-h-[52px] rounded-lg bg-[#075da2] px-8 py-4 text-sm font-semibold tracking-wide text-white shadow-sm transition-colors hover:bg-[#043a66] active:bg-[#032d50] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2]">
+                    Book a Personalized Demo
+                </a>
+            </div>
+
+            <!-- Quiet Proof Strip -->
+            <div class="mt-5 flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-y-1.5 sm:gap-y-0 text-xs sm:text-sm font-medium text-slate-500 tracking-wide">
+                <a href="#deep-dive-field-ops" class="inline-flex items-center gap-1.5 font-semibold text-[#075da2] hover:underline underline-offset-4 whitespace-nowrap">
+                    Live GPS Sales-Rep Tracking
+                </a>
+                <span class="hidden sm:inline mx-2 text-slate-300" aria-hidden="true">|</span>
+                <span class="whitespace-nowrap">One-Time License + AMC</span>
+                <span class="hidden sm:inline mx-2 text-slate-300" aria-hidden="true">|</span>
+                <span class="whitespace-nowrap">India GST-Native</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lower Band: Dual-Instrument Stage (Desktop ERP + Overlapping Field Sales Phone) -->
+    <div class="mx-auto max-w-6xl px-4 sm:px-8 lg:px-14 mt-10 sm:mt-12 lg:mt-10">
+        <div class="relative mx-auto lg:pr-24 xl:pr-28 lg:pb-6">
+            <!-- Primary Desktop Monitor Frame (desktop.mp4) -->
+            <figure class="relative">
+                <!-- Floating Desktop Callout Card (Top-Center on Mobile, Left Bottom on Desktop) -->
+                <div class="flex items-center gap-2 sm:gap-2.5 absolute -top-3 left-1/2 -translate-x-1/2 sm:-top-4 lg:translate-x-0 lg:top-auto lg:bottom-14 lg:-left-8 xl:-left-20 z-20 rounded-lg sm:rounded-xl border border-slate-200/90 bg-white/95 backdrop-blur-sm px-2.5 py-1.5 sm:px-3.5 sm:py-2.5 shadow-[0_12px_30px_-8px_rgba(15,23,42,0.14)] whitespace-nowrap">
+                    <div class="leading-tight">
+                        <p class="text-[11px] sm:text-xs font-bold text-slate-900">Track Your Sales Reps</p>
+                        <p class="text-[10px] sm:text-[11px] text-slate-500">Live routes, check-ins &amp; order flow</p>
+                    </div>
+                </div>
+                <div class="relative rounded-xl sm:rounded-2xl bg-slate-900 p-1.5 sm:p-2 shadow-[0_24px_60px_-15px_rgba(15,23,42,0.22)] ring-1 ring-slate-800">
+                    <div class="relative overflow-hidden rounded-lg sm:rounded-xl bg-slate-950 aspect-[16/9] w-full">
+                        <picture>
+                            <source media="(max-width: 767px)" srcset="{% static 'img/desktop-mobile.webp' %}" type="image/webp" />
+                            <img
+                                src="{% static 'img/desktop.webp' %}"
+                                alt="TxG ERP DashboardHub desktop view showing real-time manufacturing, inventory, and sales rep tracking"
+                                width="1920"
+                                height="1080"
+                                fetchpriority="high"
+                                decoding="async"
+                                class="h-full w-full object-cover object-top scale-[1.04] origin-top block"
+                            />
+                        </picture>
+                        <video
+                            id="hero-desktop-video"
+                            loop
+                            muted
+                            playsinline
+                            preload="none"
+                            tabindex="0"
+                            data-src="{% static 'video/desktop.mp4' %}"
+                            data-src-mobile="{% static 'video/desktop-mobile.mp4' %}"
+                            aria-label="TxG ERP desktop walkthrough video, click to pause or resume"
+                            class="hero-click-video absolute inset-0 h-full w-full object-cover object-top scale-[1.04] origin-top block cursor-pointer opacity-0 transition-opacity duration-300 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#38BDF8]"
+                        ></video>
+                    </div>
+                </div>
+            </figure>
+
+            <!-- Overlapping Upright Field-Rep Phone Frame (mobile.mp4) -->
+            <figure class="relative mt-8 mx-auto w-[230px] sm:w-[244px] lg:mt-0 lg:mx-0 lg:w-[216px] xl:w-[236px] lg:absolute lg:-bottom-4 lg:right-0 z-10">
+                <!-- Floating Phone Callout Card (Right End) -->
+                <div class="flex items-center gap-2 sm:gap-2.5 absolute -top-3 -right-12 sm:-top-4 sm:-right-6 lg:top-10 lg:-right-16 xl:-right-32 z-20 rounded-lg sm:rounded-xl border border-slate-200/90 bg-white/95 backdrop-blur-sm px-2.5 py-1.5 sm:px-3.5 sm:py-2.5 shadow-[0_12px_30px_-8px_rgba(15,23,42,0.18)] whitespace-nowrap">
+                    <div class="leading-tight">
+                        <p class="text-[11px] sm:text-xs font-bold text-slate-900">Navigate With Our App</p>
+                        <p class="text-[10px] sm:text-[11px] text-slate-500">Find outlets &amp; submit orders on site</p>
+                    </div>
+                </div>
+                <div class="relative rounded-[32px] lg:rounded-[34px] bg-slate-900 p-2 shadow-[0_28px_60px_-15px_rgba(15,23,42,0.32)] ring-1 ring-slate-800">
+                    <div class="mx-auto mb-1.5 h-1.5 w-12 rounded-full bg-slate-800" aria-hidden="true"></div>
+                    <div class="relative overflow-hidden rounded-[24px] lg:rounded-[26px] bg-slate-950 aspect-[886/1920] w-full">
+                        <picture>
+                            <source media="(max-width: 767px)" srcset="{% static 'img/mobile-mobile.webp' %}" type="image/webp" />
+                            <img
+                                src="{% static 'img/mobile.webp' %}"
+                                alt="TxG ERP Field Sales Rep mobile app showing live GPS check-in and order tracking"
+                                width="886"
+                                height="1920"
+                                decoding="async"
+                                class="h-full w-full object-cover object-top block"
+                            />
+                        </picture>
+                        <video
+                            id="hero-mobile-video"
+                            loop
+                            muted
+                            playsinline
+                            preload="none"
+                            tabindex="0"
+                            data-src="{% static 'video/mobile.mp4' %}"
+                            data-src-mobile="{% static 'video/mobile-mobile.mp4' %}"
+                            aria-label="TxG ERP field sales mobile app video, click to pause or resume"
+                            class="hero-click-video absolute inset-0 h-full w-full object-cover object-top block cursor-pointer opacity-0 transition-opacity duration-300 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#38BDF8]"
+                        ></video>
+                    </div>
+                </div>
+            </figure>
+        </div>
+    </div>
+</section>
+
+<script>
+(function() {
+    const heroVideos = document.querySelectorAll('.hero-click-video');
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isMobileViewport = window.matchMedia('(max-width: 767px)').matches;
+
+    function loadHeroVideo(video, autoplay) {
+        if (!video) return;
+        if (!video.dataset.loaded) {
+            const src = (isMobileViewport && video.getAttribute('data-src-mobile')) || video.getAttribute('data-src');
+            if (!src) return;
+            video.src = src;
+            video.dataset.loaded = 'true';
+            video.addEventListener('playing', () => {
+                video.classList.remove('opacity-0');
+                video.classList.add('opacity-100');
+            }, { once: true });
+            video.load();
+        }
+        if (autoplay) {
+            video.play().catch(() => {});
+        }
+    }
+
+    function toggleVideo(video) {
+        if (!video.dataset.loaded) {
+            loadHeroVideo(video, true);
+            return;
+        }
+        if (video.paused) {
+            video.play().catch(() => {});
+        } else {
+            video.pause();
+        }
+    }
+
+    heroVideos.forEach(video => {
+        video.addEventListener('click', () => toggleVideo(video));
+        video.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggleVideo(video);
+            }
+        });
+    });
+
+    if (!prefersReducedMotion) {
+        const startHeroVideos = () => heroVideos.forEach(v => loadHeroVideo(v, true));
+        if (document.readyState === 'complete') {
+            startHeroVideos();
+        } else {
+            window.addEventListener('load', startHeroVideos, { once: true });
+        }
+    }
+})();
+</script>
+
+<!-- =========================================================================
+     SECTION 2: THE OPERATIONAL DISCONNECT (TOP-SPLIT HEADER + FULL-WIDTH HAIRLINE TABLE)
+   ========================================================================= -->
+<section id="operational-disconnect" class="relative bg-[#F8FAFC] py-20 sm:py-28 border-b border-slate-200/80">
+    <div class="mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
+
+        <!-- Top-Split Header -->
+        <div class="grid gap-6 lg:grid-cols-[1.2fr_1fr] lg:gap-12 lg:items-end">
+            <h2 class="text-2xl sm:text-3xl lg:text-[2.125rem] font-extrabold tracking-[-0.02em] text-slate-900 leading-[1.15]">
+                Your business runs as one operation. Your tools shouldn’t run as five.
+            </h2>
+            <p class="text-base sm:text-[1.0625rem] font-normal leading-relaxed text-slate-600">
+                Disconnected spreadsheets create daily friction as you scale, Turning minor handoff delays into stock blind spots and slow decisions.
+            </p>
+        </div>
+
+        <!-- Full-Width Hairline Table -->
+        <div class="mt-12 sm:mt-14 border-t border-b border-[#E2E8F0] divide-y divide-[#E2E8F0]">
+            <!-- Table Header Row -->
+            <div class="hidden md:grid md:grid-cols-[160px_1fr_40px_1.25fr] items-center py-3.5 text-[10px] font-bold uppercase tracking-[0.14em] text-slate-600">
+                <span>Function</span>
+                <span>Traditional Approach</span>
+                <span aria-hidden="true"></span>
+                <span class="text-[#075da2] md:pl-6">With TxG ERP</span>
+            </div>
+
+            <!-- Row 01 -->
+            <div class="py-5 md:py-0 grid gap-3 md:grid-cols-[160px_1fr_40px_1.25fr] md:items-center text-sm leading-relaxed">
+                <div class="flex items-baseline gap-2.5 md:py-5">
+                    <span class="text-xs font-semibold tabular-nums text-slate-600">01</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Procurement</span>
+                </div>
+                <div class="text-slate-500 font-normal md:py-5">
+                    Purchase planning happens in one place.
+                </div>
+                <div class="hidden md:flex justify-center text-slate-300 text-base leading-none" aria-hidden="true">&rarr;</div>
+                <div class="font-medium text-slate-900 bg-white/80 md:bg-white md:border-l md:border-[#E2E8F0] p-3.5 md:p-0 md:pl-6 md:py-5 rounded-lg md:rounded-none">
+                    <span class="text-slate-300 text-base leading-none md:hidden mr-1.5" aria-hidden="true">&rarr;</span>Linked directly to live stock levels, BOM shortages, and vendor POs.
+                </div>
+            </div>
+
+            <!-- Row 02 -->
+            <div class="py-5 md:py-0 grid gap-3 md:grid-cols-[160px_1fr_40px_1.25fr] md:items-center text-sm leading-relaxed">
+                <div class="flex items-baseline gap-2.5 md:py-5">
+                    <span class="text-xs font-semibold tabular-nums text-slate-600">02</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Production</span>
+                </div>
+                <div class="text-slate-500 font-normal md:py-5">
+                    Production updates live in spreadsheets.
+                </div>
+                <div class="hidden md:flex justify-center text-slate-300 text-base leading-none" aria-hidden="true">&rarr;</div>
+                <div class="font-medium text-slate-900 bg-white/80 md:bg-white md:border-l md:border-[#E2E8F0] p-3.5 md:p-0 md:pl-6 md:py-5 rounded-lg md:rounded-none">
+                    <span class="text-slate-300 text-base leading-none md:hidden mr-1.5" aria-hidden="true">&rarr;</span>Real-time work orders, stage routing, and job-work challans.
+                </div>
+            </div>
+
+            <!-- Row 03 -->
+            <div class="py-5 md:py-0 grid gap-3 md:grid-cols-[160px_1fr_40px_1.25fr] md:items-center text-sm leading-relaxed">
+                <div class="flex items-baseline gap-2.5 md:py-5">
+                    <span class="text-xs font-semibold tabular-nums text-slate-600">03</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Inventory</span>
+                </div>
+                <div class="text-slate-500 font-normal md:py-5">
+                    Stock is checked separately.
+                </div>
+                <div class="hidden md:flex justify-center text-slate-300 text-base leading-none" aria-hidden="true">&rarr;</div>
+                <div class="font-medium text-slate-900 bg-white/80 md:bg-white md:border-l md:border-[#E2E8F0] p-3.5 md:p-0 md:pl-6 md:py-5 rounded-lg md:rounded-none">
+                    <span class="text-slate-300 text-base leading-none md:hidden mr-1.5" aria-hidden="true">&rarr;</span>Live warehouse, bin-card, and raw-material lot visibility.
+                </div>
+            </div>
+
+            <!-- Row 04 -->
+            <div class="py-5 md:py-0 grid gap-3 md:grid-cols-[160px_1fr_40px_1.25fr] md:items-center text-sm leading-relaxed">
+                <div class="flex items-baseline gap-2.5 md:py-5">
+                    <span class="text-xs font-semibold tabular-nums text-slate-600">04</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Sales &amp; Field</span>
+                </div>
+                <div class="text-slate-500 font-normal md:py-5">
+                    Sales teams call the office for order status.
+                </div>
+                <div class="hidden md:flex justify-center text-slate-300 text-base leading-none" aria-hidden="true">&rarr;</div>
+                <div class="font-medium text-slate-900 bg-white/80 md:bg-white md:border-l md:border-[#E2E8F0] p-3.5 md:p-0 md:pl-6 md:py-5 rounded-lg md:rounded-none">
+                    <span class="text-slate-300 text-base leading-none md:hidden mr-1.5" aria-hidden="true">&rarr;</span>Instant order tracking and mobile check-ins from the field.
+                </div>
+            </div>
+
+            <!-- Row 05 -->
+            <div class="py-5 md:py-0 grid gap-3 md:grid-cols-[160px_1fr_40px_1.25fr] md:items-center text-sm leading-relaxed">
+                <div class="flex items-baseline gap-2.5 md:py-5">
+                    <span class="text-xs font-semibold tabular-nums text-slate-600">05</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Finance</span>
+                </div>
+                <div class="text-slate-500 font-normal md:py-5">
+                    Finance prepares reports from multiple sources.
+                </div>
+                <div class="hidden md:flex justify-center text-slate-300 text-base leading-none" aria-hidden="true">&rarr;</div>
+                <div class="font-medium text-slate-900 bg-white/80 md:bg-white md:border-l md:border-[#E2E8F0] p-3.5 md:p-0 md:pl-6 md:py-5 rounded-lg md:rounded-none">
+                    <span class="text-slate-300 text-base leading-none md:hidden mr-1.5" aria-hidden="true">&rarr;</span>Operational entries flow straight into double-entry GL and GST returns.
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- =========================================================================
+     SECTION 3: THE 7-STAGE LIFECYCLE MAP (CONNECTED RAIL + DETAIL PANEL)
+   ========================================================================= -->
+<section id="lifecycle-map" class="relative bg-white py-12 sm:py-16 border-b border-slate-200/80">
+    <div class="mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
+        <!-- Top Header -->
+        <div class="max-w-3xl">
+            <h2 class="mt-3 text-2xl sm:text-3xl lg:text-[2.25rem] font-extrabold tracking-[-0.02em] text-slate-900 leading-[1.15]">
+                One continuous chain, from raw material to balance sheet.
+            </h2>
+            <p class="mt-4 text-base sm:text-[1.0625rem] font-normal leading-relaxed text-slate-600">
+                Every stage automatically feeds the next, eliminating manual re-entry across your factory floor, warehouse, sales team, and accounts desk.
+            </p>
+        </div>
+
+        <!-- Desktop: Interactive Horizontal Process Rail + Single Detail Panel -->
+        <div class="hidden lg:block mt-14">
+            <!-- 7-Node Process Rail -->
+            <div class="relative" role="tablist" aria-label="TxG ERP 7-stage operational lifecycle">
+                <!-- Base 1px Light Gray Line -->
+                <div class="absolute top-5 left-[7%] right-[7%] h-px bg-[#E2E8F0]" aria-hidden="true"></div>
+                <!-- Active TxG Blue Progress Line -->
+                <div id="lifecycle-progress-line" class="absolute top-5 left-[7%] h-[2px] bg-[#075da2]" style="width: 0%;" aria-hidden="true"></div>
+
+                <div class="relative grid grid-cols-7 gap-2">
+                    <button type="button" role="tab" aria-selected="true" data-stage="0" class="lifecycle-node group flex flex-col items-center text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#075da2] rounded-lg cursor-pointer">
+                        <span class="node-badge flex h-10 w-10 items-center justify-center rounded-full border border-[#075da2] bg-[#075da2] text-xs font-bold tabular-nums text-white transition-colors">01</span>
+                        <span class="node-label mt-3 text-xs font-bold text-slate-900 transition-colors">Plan &amp; Procure</span>
+                    </button>
+
+                    <button type="button" role="tab" aria-selected="false" data-stage="1" class="lifecycle-node group flex flex-col items-center text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#075da2] rounded-lg cursor-pointer">
+                        <span class="node-badge flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-xs font-bold tabular-nums text-slate-600 group-hover:border-[#075da2] group-hover:text-[#075da2] transition-colors">02</span>
+                        <span class="node-label mt-3 text-xs font-medium text-slate-600 group-hover:text-slate-900 transition-colors">Store &amp; Track</span>
+                    </button>
+
+                    <button type="button" role="tab" aria-selected="false" data-stage="2" class="lifecycle-node group flex flex-col items-center text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#075da2] rounded-lg cursor-pointer">
+                        <span class="node-badge flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-xs font-bold tabular-nums text-slate-600 group-hover:border-[#075da2] group-hover:text-[#075da2] transition-colors">03</span>
+                        <span class="node-label mt-3 text-xs font-medium text-slate-600 group-hover:text-slate-900 transition-colors">Plan Production</span>
+                    </button>
+
+                    <button type="button" role="tab" aria-selected="false" data-stage="3" class="lifecycle-node group flex flex-col items-center text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#075da2] rounded-lg cursor-pointer">
+                        <span class="node-badge flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-xs font-bold tabular-nums text-slate-600 group-hover:border-[#075da2] group-hover:text-[#075da2] transition-colors">04</span>
+                        <span class="node-label mt-3 text-xs font-medium text-slate-600 group-hover:text-slate-900 transition-colors">Manufacture</span>
+                    </button>
+
+                    <button type="button" role="tab" aria-selected="false" data-stage="4" class="lifecycle-node group flex flex-col items-center text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#075da2] rounded-lg cursor-pointer">
+                        <span class="node-badge flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-xs font-bold tabular-nums text-slate-600 group-hover:border-[#075da2] group-hover:text-[#075da2] transition-colors">05</span>
+                        <span class="node-label mt-3 text-xs font-medium text-slate-600 group-hover:text-slate-900 transition-colors">Inspect &amp; Cost</span>
+                    </button>
+
+                    <button type="button" role="tab" aria-selected="false" data-stage="5" class="lifecycle-node group flex flex-col items-center text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#075da2] rounded-lg cursor-pointer">
+                        <span class="node-badge flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-xs font-bold tabular-nums text-slate-600 group-hover:border-[#075da2] group-hover:text-[#075da2] transition-colors">06</span>
+                        <span class="node-label mt-3 text-xs font-medium text-slate-600 group-hover:text-slate-900 transition-colors">Sell &amp; Fulfil</span>
+                    </button>
+
+                    <button type="button" role="tab" aria-selected="false" data-stage="6" class="lifecycle-node group flex flex-col items-center text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#075da2] rounded-lg cursor-pointer">
+                        <span class="node-badge flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-xs font-bold tabular-nums text-slate-600 group-hover:border-[#075da2] group-hover:text-[#075da2] transition-colors">07</span>
+                        <span class="node-label mt-3 text-xs font-medium text-slate-600 group-hover:text-slate-900 transition-colors">Account &amp; Report</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Live Stage Detail Panel -->
+            <div id="lifecycle-detail-panel" role="tabpanel" class="mt-10 rounded-xl border border-[#054a82] bg-[#054a82] p-8 lg:p-10 text-white shadow-sm">
+                <div class="grid grid-cols-2 gap-10 lg:gap-12 items-center">
+                    <!-- Left Column (50% — What Happens Here) -->
+                    <div class="space-y-5">
+                        <h3 id="stage-title" class="text-lg font-extrabold tracking-tight text-white tabular-nums uppercase">
+                            01 / Plan &amp; Procure
+                        </h3>
+                        <p id="stage-desc" class="text-[15px] leading-relaxed text-blue-50/90">
+                            Raise material indents directly from reorder thresholds and production BOM shortages, then issue approved vendor purchase orders.
+                        </p>
+                        <div id="stage-tags" class="flex flex-wrap gap-2 pt-1">
+                            <span class="inline-flex items-center rounded-md border border-white/25 bg-white/10 px-3 py-1 text-xs font-medium text-white">Material Indents</span>
+                            <span class="inline-flex items-center rounded-md border border-white/25 bg-white/10 px-3 py-1 text-xs font-medium text-white">Vendor Quotes</span>
+                            <span class="inline-flex items-center rounded-md border border-white/25 bg-white/10 px-3 py-1 text-xs font-medium text-white">Purchase Orders</span>
+                            <span class="inline-flex items-center rounded-md border border-white/25 bg-white/10 px-3 py-1 text-xs font-medium text-white">Rate Contracts</span>
+                        </div>
+                    </div>
+
+                    <!-- Right Column (50% — The System Handoff) -->
+                    <div class="rounded-lg border border-white/20 bg-white/10 divide-y divide-white/15">
+                        <div class="px-5 py-4">
+                            <p id="handoff-in-label" class="text-[11px] font-bold uppercase tracking-[0.12em] text-blue-200">Receives from Forecast &amp; Stock</p>
+                            <p id="handoff-in-val" class="mt-1 text-sm font-semibold text-white">Minimum reorder alerts &amp; open production material shortages</p>
+                        </div>
+                        <div class="px-5 py-4">
+                            <p class="text-[11px] font-bold uppercase tracking-[0.12em] text-white">Updates in Real Time</p>
+                            <p id="handoff-live-val" class="mt-1 text-sm font-semibold text-white">Open PO commitments, vendor lead times &amp; expected arrivals</p>
+                        </div>
+                        <div class="px-5 py-4">
+                            <p id="handoff-out-label" class="text-[11px] font-bold uppercase tracking-[0.12em] text-blue-200">Hands off to Stage 02</p>
+                            <p id="handoff-out-val" class="mt-1 text-sm font-semibold text-white">Approved PO schedule ready for gate entry &amp; GRN</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile: Clean Vertical Accordion (01 to 07) -->
+        <div id="lifecycle-mobile-accordion" class="lg:hidden mt-10 rounded-xl border border-[#E2E8F0] divide-y divide-[#E2E8F0] bg-white overflow-hidden">
+            <!-- Populated by inline script below -->
+        </div>
+    </div>
+</section>
+
+
+
+<!-- =========================================================================
+     SECTION 4: ALL 10 MODULES AT A GLANCE (2x5 UNIFIED INDEX)
+   ========================================================================= -->
+{% comment %} <section id="platform-modules" class="relative bg-[#0B1220] py-14 sm:py-20 border-b border-slate-800">
+    <div class="mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
+        <!-- Header -->
+        <div class="text-center">
+            <h2 class="text-2xl sm:text-3xl lg:text-[2.25rem] font-extrabold tracking-[-0.02em] text-white leading-[1.15]">
+                10 Core Modules.
+                <span class="block sm:inline text-[#38BDF8]">One Shared Backbone.</span>
+            </h2>
+        </div>
+
+        <!-- 2x5 Unified Index Container -->
+        <div class="mt-10 rounded-xl border border-slate-800 bg-[#111A2E] overflow-hidden">
+            <div class="grid grid-cols-1 md:grid-cols-2">
+                <!-- 01 Procurement -->
+                <div class="group p-7 sm:p-8 border-b border-slate-800 md:border-r transition-colors hover:bg-[#16223B]">
+                    <div class="flex items-baseline gap-3">
+                        <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">01</span>
+                        <h3 class="text-base font-bold text-white">Procurement</h3>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                        Vendors, purchase requisitions &amp; orders, goods receipts (GRN), purchase returns, and replenishment alerts.
+                    </p>
+                </div>
+
+                <!-- 02 Inventory & Warehousing -->
+                <div class="group p-7 sm:p-8 border-b border-slate-800 transition-colors hover:bg-[#16223B]">
+                    <div class="flex items-baseline gap-3">
+                        <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">02</span>
+                        <h3 class="text-base font-bold text-white">Inventory &amp; Warehousing</h3>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                        Product catalogues, variants, warehouse &amp; distributor stock, raw-material lots, stock movements, bin-card visibility, and price cards.
+                    </p>
+                </div>
+
+                <!-- 03 Manufacturing -->
+                <div class="group p-7 sm:p-8 border-b border-slate-800 md:border-r transition-colors hover:bg-[#16223B]">
+                    <div class="flex items-baseline gap-3">
+                        <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">03</span>
+                        <h3 class="text-base font-bold text-white">Manufacturing</h3>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                        BOM, material planning, reservations, work orders, work centres, in-house &amp; outsourced job-work, WIP, QC, rework, costing, and finished-goods handover.
+                    </p>
+                </div>
+
+                <!-- 04 Sales & Orders -->
+                <div class="group p-7 sm:p-8 border-b border-slate-800 transition-colors hover:bg-[#16223B]">
+                    <div class="flex items-baseline gap-3">
+                        <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">04</span>
+                        <h3 class="text-base font-bold text-white">Sales &amp; Orders</h3>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                        Multi-source sales orders, processing, approvals, fulfilment, and shipment workflows.
+                    </p>
+                </div>
+
+                <!-- 05 Distribution -->
+                <div class="group p-7 sm:p-8 border-b border-slate-800 md:border-r transition-colors hover:bg-[#16223B]">
+                    <div class="flex items-baseline gap-3">
+                        <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">05</span>
+                        <h3 class="text-base font-bold text-white">Distribution</h3>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                        Distributor &amp; retailer onboarding, B2B ordering, price cards, stock, credit-ledger workflows, GR confirmation, and returns.
+                    </p>
+                </div>
+
+                <!-- 06 CRM -->
+                <div class="group p-7 sm:p-8 border-b border-slate-800 transition-colors hover:bg-[#16223B]">
+                    <div class="flex items-baseline gap-3">
+                        <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">06</span>
+                        <h3 class="text-base font-bold text-white">CRM</h3>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                        Lead capture, ownership, follow-up activity, and visit scheduling.
+                    </p>
+                </div>
+
+                <!-- 07 Sales Rep Operations -->
+                <div class="group p-7 sm:p-8 border-b border-slate-800 md:border-r transition-colors hover:bg-[#16223B]">
+                    <div class="flex items-baseline gap-3">
+                        <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">07</span>
+                        <h3 class="text-base font-bold text-white">Sales Rep Operations</h3>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                        Mobile workflows for nearby outlet discovery, GPS check-in/out, visit tracking, reports, onboarding, and checked-in order submission.
+                    </p>
+                </div>
+
+                <!-- 08 Accounting & Indian GST -->
+                <div class="group p-7 sm:p-8 border-b border-slate-800 transition-colors hover:bg-[#16223B]">
+                    <div class="flex items-baseline gap-3">
+                        <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">08</span>
+                        <h3 class="text-base font-bold text-white">Accounting &amp; Indian GST</h3>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                        Double-entry accounting, general ledger, financial reports, bank reconciliation, and India-focused GST preparation &amp; reconciliation.
+                    </p>
+                </div>
+
+                <!-- 09 D2C E-Commerce -->
+                <div class="group p-7 sm:p-8 border-b md:border-b-0 border-slate-800 md:border-r transition-colors hover:bg-[#16223B]">
+                    <div class="flex items-baseline gap-3">
+                        <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">09</span>
+                        <h3 class="text-base font-bold text-white">D2C E-Commerce</h3>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                        Storefront, OTP login, cart, wishlist, promotional codes, wallet, returns, and exchanges.
+                    </p>
+                </div>
+
+                <!-- 10 Platform & Admin -->
+                <div class="group p-7 sm:p-8 transition-colors hover:bg-[#16223B]">
+                    <div class="flex items-baseline gap-3">
+                        <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">10</span>
+                        <h3 class="text-base font-bold text-white">Platform &amp; Admin</h3>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+                        Role-based access control (RBAC), audit logs, notifications, and executive dashboards.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section> {% endcomment %}
+
+
+
+
+<!-- =========================================================================
+     SECTION 7: FIELD SALES & MOBILE OPERATIONS (DARK THEME + 55/45 SPLIT + PHONE STAGE)
+   ========================================================================= -->
+<section id="deep-dive-field-ops" class="relative bg-[#0B1220] py-10 sm:py-14 border-b border-slate-800">
+    <div class="mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
+        <div class="grid gap-10 lg:grid-cols-[1.22fr_1fr] lg:gap-14 items-center">
+
+            <!-- Left Column (55%): Narrative + Simple 4-Row Feature List -->
+            <div class="space-y-7">
+                <div class="space-y-4">
+                    <h2 class="text-2xl sm:text-3xl lg:text-[2.25rem] font-extrabold tracking-[-0.02em] text-white leading-[1.15]">
+                        Field sales, verified from check-in to order.
+                    </h2>
+                    <p class="text-base sm:text-[1.0625rem] font-normal leading-relaxed text-slate-300 max-w-xl">
+                        Stop relying on phone calls and end-of-day messages for field updates. Give your reps a GPS-backed mobile workflow that syncs straight into TxG ERP.
+                    </p>
+                </div>
+
+                <!-- Simple Feature List (No Numbering, No Highlights) -->
+                <div class="border-t border-slate-800 divide-y divide-slate-800">
+                    <div class="py-4">
+                        <p class="text-sm font-bold text-white">Live Sales-Rep Tracking &amp; GPS Check-In</p>
+                        <p class="mt-1 text-sm text-slate-300">Track your field reps’ live routes, verified check-ins, and location pings in real time.</p>
+                    </div>
+                    <div class="py-4">
+                        <p class="text-sm font-bold text-white">Nearby Outlet Discovery</p>
+                        <p class="mt-1 text-sm text-slate-300">Locate nearby retailers and distributors by live distance.</p>
+                    </div>
+                    <div class="py-4">
+                        <p class="text-sm font-bold text-white">Onboarding &amp; Visit Reports</p>
+                        <p class="mt-1 text-sm text-slate-300">Capture new leads or retailers and submit visit reports on site.</p>
+                    </div>
+                    <div class="py-4">
+                        <p class="text-sm font-bold text-white">Checked-In Order Submission</p>
+                        <p class="mt-1 text-sm text-slate-300">Place live B2B orders directly during an active store visit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column (45%): Vertical Phone on Dark Section Background -->
+            <div class="flex items-center justify-center">
+                <!-- Flat Matte-Charcoal Phone Frame (0° tilt) -->
+                <div class="relative w-[250px] sm:w-[276px] rounded-[38px] bg-slate-900 p-2.5 shadow-[0_24px_55px_-15px_rgba(0,0,0,0.45)] ring-1 ring-white/15">
+                    <!-- Subtle Top Speaker / Camera Pill -->
+                    <div class="mx-auto mb-2 h-1.5 w-14 rounded-full bg-slate-800" aria-hidden="true"></div>
+
+                    <!-- Phone Screen Viewport (Click to Play/Pause) -->
+                    <div class="relative overflow-hidden rounded-[28px] bg-slate-950 aspect-[886/1920] w-full">
+                        <img
+                            src="{% static 'img/sales.webp' %}"
+                            alt="TxG ERP Field Sales mobile app screen"
+                            width="886"
+                            height="1920"
+                            loading="lazy"
+                            decoding="async"
+                            class="h-full w-full object-cover object-top block"
+                        />
+                        <video
+                            id="field-ops-video"
+                            loop
+                            muted
+                            playsinline
+                            preload="none"
+                            tabindex="0"
+                            data-src="{% static 'video/mobile.mp4' %}"
+                            data-src-mobile="{% static 'video/mobile-mobile.mp4' %}"
+                            aria-label="TxG ERP Field Sales mobile app workflow, click to pause or resume"
+                            class="absolute inset-0 h-full w-full object-cover object-top block cursor-pointer opacity-0 transition-opacity duration-300 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#38BDF8]"
+                        ></video>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script>
+(function() {
+    const section = document.getElementById('deep-dive-field-ops');
+    const video = document.getElementById('field-ops-video');
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isMobileViewport = window.matchMedia('(max-width: 767px)').matches;
+    let videoLoaded = false;
+
+    function loadAndPlayVideo(forcePlay) {
+        if (!video) return;
+        if (!videoLoaded) {
+            const src = (isMobileViewport && video.getAttribute('data-src-mobile')) || video.getAttribute('data-src');
+            if (!src) return;
+            video.src = src;
+            videoLoaded = true;
+            video.addEventListener('playing', () => {
+                video.classList.remove('opacity-0');
+                video.classList.add('opacity-100');
+            }, { once: true });
+            video.load();
+        }
+        if (forcePlay || !prefersReducedMotion) {
+            video.play().catch(() => {});
+        }
+    }
+
+    function toggleFieldVideo() {
+        if (!videoLoaded) {
+            loadAndPlayVideo(true);
+            return;
+        }
+        if (video.paused) {
+            video.play().catch(() => {});
+        } else {
+            video.pause();
+        }
+    }
+
+    if (section && 'IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    loadAndPlayVideo(false);
+                    observer.unobserve(section);
+                }
+            });
+        }, { rootMargin: '120px' });
+        observer.observe(section);
+    } else {
+        loadAndPlayVideo(false);
+    }
+
+    if (video) {
+        video.addEventListener('click', toggleFieldVideo);
+        video.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggleFieldVideo();
+            }
+        });
+    }
+})();
+</script>
+
+<!-- =========================================================================
+     SECTION 5: FLAGSHIP CAPABILITY — MANUFACTURING & QUALITY (55/45 SPLIT)
+   ========================================================================= -->
+<section id="deep-dive-manufacturing" class="relative bg-[#F8FAFC] py-16 sm:py-24 border-b border-slate-200/80">
+    <div class="mx-auto max-w-[92rem] px-6 sm:px-10 lg:px-14">
+        <div class="grid gap-10 lg:grid-cols-[0.78fr_1.22fr] lg:gap-12 items-center">
+            <!-- Left Side: Narrative + 2x2 Capability Cards -->
+            <div class="space-y-6">
+                <div class="space-y-3">
+                    <h2 class="text-2xl sm:text-3xl lg:text-[2.125rem] font-extrabold tracking-[-0.02em] text-slate-900 leading-[1.15]">
+                        Production built around how your factory actually runs.
+                    </h2>
+                    <p class="text-base sm:text-[1.0625rem] font-normal leading-relaxed text-slate-600">
+                        Stop leaking margins to spreadsheet schedules and untracked job-work. TxG ERP gives you stage-by-stage control from BOM to finished-goods handover.
+                    </p>
+                </div>
+
+                <!-- 2x2 Capability Cards -->
+                <div class="grid grid-cols-2 gap-2.5">
+                    <div class="rounded-lg border border-slate-200 bg-white px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800">Production Orders</div>
+                    <div class="rounded-lg border border-slate-200 bg-white px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800">BOM &amp; Reserve</div>
+                    <div class="rounded-lg border border-slate-200 bg-white px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800">Job-Work Challan</div>
+                    <div class="rounded-lg border border-slate-200 bg-white px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800">Batch Costing</div>
+                </div>
+            </div>
+
+            <!-- Right Side: Crisp Bordered Screenshot -->
+            <div id="mfg-main-window" class="overflow-hidden rounded-xl border border-slate-200 bg-white will-change-transform">
+                <div class="relative overflow-hidden">
+                    <img
+                        id="mfg-screen-img"
+                        src="{% static 'img/manufacturing.webp' %}"
+                        alt="TxG ERP Manufacturing Production Orders and Flow Trace"
+                        width="1600"
+                        height="1000"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-auto block object-cover scale-[1.02] origin-center"
+                    />
+                    <div class="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-white to-transparent" aria-hidden="true"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+(function() {
+    const mainWin = document.getElementById('mfg-main-window');
+    const section = document.getElementById('deep-dive-manufacturing');
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Subtle Scroll-Linked Scale (0.97 -> 1.0)
+    if (!prefersReducedMotion && section && mainWin) {
+        let ticking = false;
+        function updateParallax() {
+            const rect = section.getBoundingClientRect();
+            const vh = window.innerHeight;
+            const progress = Math.min(1, Math.max(0, (vh - rect.top) / (vh * 0.85)));
+            const scale = 0.97 + (0.03 * progress);
+            mainWin.style.transform = `scale(${scale.toFixed(4)})`;
+            ticking = false;
+        }
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(updateParallax);
+                ticking = true;
+            }
+        }, { passive: true });
+        updateParallax();
+    }
+})();
+</script>
+
+<!-- =========================================================================
+     SECTION 6: ACCOUNTING & INDIAN GST (LIGHT THEME + REVERSED 60/40 SPLIT)
+   ========================================================================= -->
+<section id="deep-dive-accounting" class="relative bg-white py-16 sm:py-24 border-b border-slate-200/80">
+    <div class="mx-auto max-w-[92rem] px-6 sm:px-10 lg:px-14">
+        <div class="grid gap-10 lg:grid-cols-[1.35fr_0.9fr] lg:gap-12 items-center">
+
+            <!-- Left Side (60%): Docked Light Top View-Switcher + Flat Dashboard Frame -->
+            <div class="overflow-hidden rounded-xl border border-slate-200 bg-white">
+                <!-- Docked Light Segmented Tab Bar -->
+                <div class="flex flex-nowrap items-center gap-1 overflow-x-auto border-b border-slate-200 bg-[#F8FAFC] px-3 py-2" role="tablist" aria-label="Accounting and GST views">
+                    <button type="button" role="tab" aria-selected="true" data-acct-src="{% static 'img/accounts.webp' %}" class="acct-tab-btn shrink-0 whitespace-nowrap cursor-pointer rounded-md bg-[#075da2] px-3 py-1.5 text-xs font-semibold text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2]">
+                        Dashboard
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" data-acct-src="{% static 'img/daybook.webp' %}" class="acct-tab-btn shrink-0 whitespace-nowrap cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium text-slate-600 hover:text-slate-900 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2]">
+                        Day Book
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" data-acct-src="{% static 'img/stock-valuation.webp' %}" class="acct-tab-btn shrink-0 whitespace-nowrap cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium text-slate-600 hover:text-slate-900 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2]">
+                        Stock Valuations
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" data-acct-src="{% static 'img/gst.webp' %}" class="acct-tab-btn shrink-0 whitespace-nowrap cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium text-slate-600 hover:text-slate-900 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2]">
+                        GST Filings
+                    </button>
+                </div>
+
+                <!-- Flat 0° Tilt Dashboard Image -->
+                <div id="acct-screen-wrap" class="bg-white transition-opacity duration-200">
+                    <img
+                        id="acct-screen-img"
+                        src="{% static 'img/accounts.webp' %}"
+                        alt="TxG ERP Operational Accounting and Indian GST Reconciliation"
+                        width="1600"
+                        height="1000"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-auto block object-cover"
+                    />
+                </div>
+            </div>
+
+            <!-- Right Side (40%): Tight Copy + CA / CFO Proof Grid -->
+            <div class="space-y-7">
+                <div class="space-y-4">
+                    <h2 class="text-2xl sm:text-3xl lg:text-[2.125rem] font-extrabold tracking-[-0.02em] text-slate-900 leading-[1.15]">
+                        Operational accounting, built for Indian GST.
+                    </h2>
+                    <p class="text-base sm:text-[1.0625rem] font-normal leading-relaxed text-slate-600">
+                        Stop stitching together spreadsheets at month-end. Every purchase, job-work challan, and sale flows directly into your double-entry ledger and GST filings.
+                    </p>
+                </div>
+
+                <!-- 2x3 Hairline Spec Grid (Zero Boxes, Zero Icons) -->
+                <div class="grid grid-cols-2 border-t border-[#E2E8F0] text-xs sm:text-sm font-medium text-slate-700">
+                    <div class="py-3.5 pr-4 border-b border-[#E2E8F0]">Double-Entry GL &amp; Journals</div>
+                    <div class="py-3.5 pl-4 border-b border-[#E2E8F0]">P&amp;L, Trial Balance &amp; BS</div>
+                    <div class="py-3.5 pr-4 border-b border-[#E2E8F0]">GSTR-1 (JSON, Excel, CSV)</div>
+                    <div class="py-3.5 pl-4 border-b border-[#E2E8F0]">GSTR-2B Reconciliation</div>
+                    <div class="py-3.5 pr-4 border-b border-[#E2E8F0]">Rule 37 / 37A ITC Tracking</div>
+                    <div class="py-3.5 pl-4 border-b border-[#E2E8F0]">Job-Work ITC-04 Support</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script>
+(function() {
+    const tabBtns = document.querySelectorAll('.acct-tab-btn');
+    const screenWrap = document.getElementById('acct-screen-wrap');
+    const screenImg = document.getElementById('acct-screen-img');
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let currentIdx = 0;
+    let acctTimer = null;
+
+    function selectAcctTab(idx) {
+        const btn = tabBtns[idx];
+        if (!btn) return;
+        currentIdx = idx;
+        const nextSrc = btn.getAttribute('data-acct-src');
+
+        tabBtns.forEach((b, i) => {
+            const active = i === idx;
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+            b.className = 'acct-tab-btn shrink-0 whitespace-nowrap cursor-pointer rounded-md px-3 py-1.5 text-xs transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2] ' +
+                (active ? 'bg-[#075da2] font-semibold text-white' : 'font-medium text-slate-600 hover:text-slate-900');
+        });
+
+        if (screenImg && nextSrc) {
+            if (screenWrap && !prefersReducedMotion) {
+                screenWrap.style.opacity = '0.6';
+                setTimeout(() => {
+                    screenImg.src = nextSrc;
+                    screenWrap.style.opacity = '1';
+                }, 140);
+            } else {
+                screenImg.src = nextSrc;
+            }
+        }
+    }
+
+    function scheduleAcctNext(delayMs) {
+        if (prefersReducedMotion) return;
+        if (acctTimer) clearTimeout(acctTimer);
+        acctTimer = setTimeout(() => {
+            selectAcctTab((currentIdx + 1) % tabBtns.length);
+            scheduleAcctNext(4500);
+        }, delayMs);
+    }
+
+    tabBtns.forEach((btn, idx) => {
+        btn.addEventListener('click', () => {
+            selectAcctTab(idx);
+            scheduleAcctNext(10000);
+        });
+    });
+
+    scheduleAcctNext(4500);
+})();
+</script>
+
+<!-- =========================================================================
+     SECTION 8: CRM (FULL-WIDTH HORIZONTAL RESET)
+   ========================================================================= -->
+<section id="deep-dive-crm" class="relative bg-[#F8FAFC] py-16 sm:py-24 border-b border-slate-200/80">
+    <div class="mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
+        <!-- Top Row: Asymmetric Split Header (55% Left / 45% Right, No Eyebrow) -->
+        <div class="grid gap-6 lg:grid-cols-[1.22fr_1fr] lg:gap-12 lg:items-end">
+            <h2 class="text-2xl sm:text-3xl lg:text-[2.25rem] font-extrabold tracking-[-0.02em] text-slate-900 leading-[1.15]">
+                Don’t let the next customer conversation get lost.
+            </h2>
+            <p class="text-base sm:text-[1.0625rem] font-normal leading-relaxed text-slate-600">
+                Bring lead capture, ownership, and follow-ups into one pipeline so your team always knows the next action.
+            </p>
+        </div>
+
+        <!-- Middle Row: Wide CRM Interface (Flat 0° Tilt, 1px Border, No Dots) -->
+        <figure class="mt-10 overflow-hidden rounded-xl border border-[#E2E8F0] ring-1 ring-slate-900/5 bg-white shadow-[0_24px_55px_-15px_rgba(15,23,42,0.08)]">
+            <img
+                src="{% static 'img/crm.webp' %}"
+                alt="TxG ERP CRM Lead Pipeline and Follow-Up Activity Timeline"
+                width="1600"
+                height="960"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-auto block object-cover"
+            />
+        </figure>
+
+        <!-- Bottom Row: 4-Column Hairline Strip (Uniform 2-Line Rhythm) -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-[#E2E8F0] divide-y sm:divide-y-0 lg:divide-x divide-[#E2E8F0]">
+            <div class="py-5 lg:pr-6">
+                <h3 class="text-sm font-bold text-slate-900">Lead Capture</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Log new prospects directly from office desks or field reps.</p>
+            </div>
+            <div class="py-5 lg:px-6">
+                <h3 class="text-sm font-bold text-slate-900">Clear Ownership</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Assign every incoming lead to one accountable team owner.</p>
+            </div>
+            <div class="py-5 lg:px-6">
+                <h3 class="text-sm font-bold text-slate-900">Follow-Up Timeline</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Keep every call, note, and next action in one timeline.</p>
+            </div>
+            <div class="py-5 lg:pl-6">
+                <h3 class="text-sm font-bold text-slate-900">Visit Scheduling</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Turn qualified leads into scheduled on-site field visits.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     SECTION 9: D2C E-COMMERCE & B2B DISTRIBUTION (58/42 SPLIT)
+   ========================================================================= -->
+<section id="deep-dive-d2c" class="relative bg-white py-16 sm:py-24 border-b border-slate-200/80">
+    <div class="mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
+        <div class="grid gap-10 lg:grid-cols-[1.38fr_1fr] lg:gap-12 items-center">
+
+            <!-- Left Side (58%): D2C Storefront Stage -->
+            <div class="relative rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1.5">
+                <div class="relative h-auto lg:h-[660px] overflow-hidden rounded-lg border border-slate-200/80 bg-white">
+                    <img
+                        src="{% static 'img/ecom.webp' %}"
+                        alt="TxG ERP D2C Storefront powered by live warehouse inventory"
+                        width="1400"
+                        height="2200"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-auto lg:h-full lg:object-cover lg:object-top block"
+                    />
+                </div>
+                <!-- Subtle Bottom Fade -->
+                <div class="pointer-events-none absolute inset-x-1.5 bottom-1.5 h-12 rounded-b-lg bg-gradient-to-t from-white to-transparent" aria-hidden="true"></div>
+            </div>
+
+            <!-- Right Side (42%): D2C-First Narrative + B2B Companion Block -->
+            <div class="space-y-6">
+                <div class="space-y-3.5">
+                    <h2 class="text-2xl sm:text-3xl lg:text-[2.125rem] font-extrabold tracking-[-0.02em] text-slate-900 leading-[1.15]">
+                        Your D2C storefront and B2B network, powered by one inventory.
+                    </h2>
+                    <p class="text-base sm:text-[1.0625rem] font-normal leading-relaxed text-slate-600">
+                        Running a separate e-commerce site alongside wholesale distribution creates stock mismatches and manual order entry. TxG ERP launches your direct-to-consumer storefront straight from your live warehouse stock.
+                    </p>
+                </div>
+
+                <!-- D2C Capabilities (Clean 2x2 Hairline Grid — No Icons, No Boxes) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 border-t border-[#E2E8F0]">
+                    <div class="py-4 sm:pr-4 border-b border-[#E2E8F0]">
+                        <h3 class="text-sm font-bold text-slate-900">OTP Login &amp; Catalogue</h3>
+                        <p class="mt-1 text-xs sm:text-sm text-slate-600">Frictionless buyer login with live variant stock.</p>
+                    </div>
+                    <div class="py-4 sm:pl-4 border-b border-[#E2E8F0]">
+                        <h3 class="text-sm font-bold text-slate-900">Cart &amp; Wishlist</h3>
+                        <p class="mt-1 text-xs sm:text-sm text-slate-600">Built-in consumer checkout flow.</p>
+                    </div>
+                    <div class="py-4 sm:pr-4 border-b border-[#E2E8F0]">
+                        <h3 class="text-sm font-bold text-slate-900">Promo Codes &amp; Wallet</h3>
+                        <p class="mt-1 text-xs sm:text-sm text-slate-600">Native discounts and customer wallet credits.</p>
+                    </div>
+                    <div class="py-4 sm:pl-4 border-b border-[#E2E8F0]">
+                        <h3 class="text-sm font-bold text-slate-900">Returns &amp; Exchanges</h3>
+                        <p class="mt-1 text-xs sm:text-sm text-slate-600">Direct restocking back into warehouse inventory.</p>
+                    </div>
+                </div>
+
+                <!-- Unified B2B Companion Card -->
+                <div class="rounded-[10px] border border-[#E2E8F0] bg-[#F8FAFC] p-4 sm:p-5">
+                    <h3 class="text-sm font-bold text-slate-900">Built alongside full B2B Distribution</h3>
+                    <p class="mt-1.5 text-xs sm:text-sm leading-relaxed text-slate-600">
+                        Manage distributor and retailer onboarding, custom price cards and overrides, distributor stock, shipment receipts, and credit-ledger payment allocation, all from the same backend.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     SECTION 10: DEPLOYMENT & COMMERCIALS (UNIFIED 2-PILLAR CONTAINER)
+   ========================================================================= -->
+<section id="deployment-scope" class="relative bg-[#F8FAFC] py-16 sm:py-24 border-b border-slate-200/80">
+    <div class="mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
+        <!-- Top Header: Tight Asymmetric Split (55% Left / 45% Right, No Eyebrow) -->
+        <div class="grid gap-6 lg:grid-cols-[1.22fr_1fr] lg:gap-12 lg:items-end">
+            <h2 class="text-2xl sm:text-3xl lg:text-[2.25rem] font-extrabold tracking-[-0.02em] text-slate-900 leading-[1.15]">
+                A dedicated ERP environment for your business.
+            </h2>
+            <p class="text-base sm:text-[1.0625rem] font-normal leading-relaxed text-slate-600">
+                No shared multi-tenant servers and no runaway per-user subscription fees. Discuss deployment and commercial scope based on your operational requirements.
+            </p>
+        </div>
+
+        <!-- Unified 2-Pillar Spec Container -->
+        <div class="mt-10 rounded-xl border border-[#E2E8F0] bg-white overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-[#E2E8F0]">
+
+                <!-- Left Half: 01 Dedicated Single-Tenant Cloud -->
+                <div class="p-7 sm:p-9 space-y-6">
+                    <div class="space-y-2">
+                        <div class="flex items-baseline gap-3">
+                            <span class="text-xs font-bold tabular-nums text-[#075da2]">01</span>
+                            <h3 class="text-lg font-bold text-slate-900">Dedicated Single-Tenant Cloud</h3>
+                        </div>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            Your own isolated application and database environment, never shared with other companies.
+                        </p>
+                    </div>
+
+                    <div class="border-t border-[#E2E8F0] divide-y divide-[#E2E8F0]">
+                        <div class="py-3.5">
+                            <p class="text-sm font-bold text-slate-900">Data Isolation</p>
+                            <p class="mt-0.5 text-sm text-slate-600">Dedicated cloud instance and database.</p>
+                        </div>
+                        <div class="py-3.5">
+                            <p class="text-sm font-bold text-slate-900">Access Governance</p>
+                            <p class="mt-0.5 text-sm text-slate-600">Role-based access control (RBAC) across every department.</p>
+                        </div>
+                        <div class="py-3.5">
+                            <p class="text-sm font-bold text-slate-900">Full Accountability</p>
+                            <p class="mt-0.5 text-sm text-slate-600">Complete system audit logs and activity tracking.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Half: 02 One-Time License + Annual Maintenance (AMC) -->
+                <div class="p-7 sm:p-9 space-y-6">
+                    <div class="space-y-2">
+                        <div class="flex items-baseline gap-3">
+                            <span class="text-xs font-bold tabular-nums text-[#075da2]">02</span>
+                            <h3 class="text-lg font-bold text-slate-900">One-Time License + Annual Maintenance (AMC)</h3>
+                        </div>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            Predictable software ownership built for long-term manufacturing and distribution.
+                        </p>
+                    </div>
+
+                    <div class="border-t border-[#E2E8F0] divide-y divide-[#E2E8F0]">
+                        <div class="py-3.5">
+                            <p class="text-sm font-bold text-slate-900">One-Time License</p>
+                            <p class="mt-0.5 text-sm text-slate-600">Own your deployment without compounding monthly seat taxes.</p>
+                        </div>
+                        <div class="py-3.5">
+                            <p class="text-sm font-bold text-slate-900">Annual Maintenance (AMC)</p>
+                            <p class="mt-0.5 text-sm text-slate-600">Ongoing technical support, updates, and cloud upkeep.</p>
+                        </div>
+                        <div class="py-3.5">
+                            <p class="text-sm font-bold text-slate-900">Scoped to Your Footprint</p>
+                            <p class="mt-0.5 text-sm text-slate-600">Commercials tailored to your modules, branches, and workflows.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Quiet Bottom Action Strip -->
+            <div class="bg-[#F8FAFC] border-t border-[#E2E8F0] px-7 sm:px-9 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                <p class="text-sm font-medium text-slate-600">
+                    Want to map out server sizing, migration, and licensing for your team?
+                </p>
+                <a href="{% url 'master:contact' %}?source=txg_erp_deployment#contact-hub" class="inline-flex items-center gap-1.5 text-sm font-bold text-[#075da2] hover:text-[#043a66] transition-colors shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2] rounded-sm">
+                    Discuss Deployment &amp; Scope &rarr;
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     SECTION 11: FINAL CTA BANNER (SOLID TXG BLUE ASYMMETRIC BANNER)
+   ========================================================================= -->
+<section id="txg-erp-cta" class="relative bg-white pt-16 sm:pt-20 pb-20 sm:pb-24">
+    <div class="mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
+        <div class="relative overflow-hidden rounded-2xl bg-[#075da2] p-8 sm:p-12 lg:p-16">
+            <div class="relative z-10 grid gap-8 lg:grid-cols-[1.85fr_1fr] lg:gap-12 lg:items-center">
+                <!-- Left Side (65%): Copy -->
+                <div class="space-y-4">
+                    <h2 class="text-2xl sm:text-3xl lg:text-[2.25rem] font-extrabold tracking-[-0.02em] text-white leading-[1.15]">
+                        Ready to connect your business operations?
+                    </h2>
+                    <p class="text-base sm:text-[1.0625rem] font-normal leading-relaxed text-white/85 max-w-2xl">
+                        See how TXG ERP can support your procurement, manufacturing, inventory, sales, distribution, and accounting workflows.
+                    </p>
+                </div>
+
+                <!-- Right Side (35%): Right-Aligned Action -->
+                <div class="flex flex-col items-start lg:items-end gap-3">
+                    <a href="{% url 'master:contact' %}?source=txg_erp#contact-hub"
+                       class="group inline-flex items-center justify-center min-h-[52px] rounded-lg bg-white px-7 py-4 text-sm font-bold tracking-wide text-[#075da2] shadow-sm transition-transform duration-200 hover:-translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                        <span>Book a Personalized Demo</span>
+                        <span class="ml-2 inline-block transition-transform duration-200 group-hover:translate-x-[3px]" aria-hidden="true">&rarr;</span>
+                    </a>
+                    <p class="text-xs font-medium text-white/75">
+                        Tailored to your modules and deployment scope.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     PRODUCT WALKTHROUGH VIDEO SECTION (SEPARATE FROM HERO)
+   ========================================================================= -->
+{% comment %} <section id="txg-erp-video" class="relative bg-[#faf8fe] py-16 sm:py-24 border-b border-slate-200/80">
+    <div class="mx-auto max-w-7xl px-4 sm:px-8 lg:px-12">
+        <figure class="relative rounded-xl sm:rounded-2xl border border-slate-200/90 bg-slate-50 shadow-[0_20px_50px_-15px_rgba(15,23,42,0.1)] overflow-hidden">
+            <!-- Minimal Instrument Chrome Bar -->
+            <div class="flex items-center justify-between border-b border-slate-200/80 bg-white px-4 sm:px-5 py-2.5 sm:py-3">
+                <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-1.5" aria-hidden="true">
+                        <span class="h-2.5 w-2.5 rounded-full bg-slate-200 border border-slate-300/80"></span>
+                        <span class="h-2.5 w-2.5 rounded-full bg-slate-200 border border-slate-300/80"></span>
+                        <span class="h-2.5 w-2.5 rounded-full bg-slate-200 border border-slate-300/80"></span>
+                    </div>
+                    <div class="h-3.5 w-px bg-slate-200" aria-hidden="true"></div>
+                    <span class="text-xs font-medium text-slate-600 tracking-tight">
+                        Tecnolynx <span class="text-slate-400 mx-1">/</span> <span class="text-slate-900 font-semibold">TxG ERP</span>
+                    </span>
+                </div>
+            </div>
+
+            <!-- High-Resolution DashboardHub Video -->
+            <div class="relative bg-slate-100 aspect-[16/9] w-full overflow-hidden">
+                <video
+                    autoplay
+                    loop
+                    muted
+                    playsinline
+                    preload="metadata"
+                    width="1600"
+                    height="900"
+                    poster="{% static 'img/hero-img-txgerp.webp' %}"
+                    aria-label="TxG ERP DashboardHub walkthrough showing real-time manufacturing, inventory, and distribution operations"
+                    class="h-full w-full object-cover object-top block"
+                >
+                    <source src="{% static 'video/hero.mp4' %}" type="video/mp4" />
+                </video>
+            </div>
+        </figure>
+    </div>
+</section> {% endcomment %}
+
+<script>
+(function() {
+    const stages = [
+        {
+            num: "01",
+            name: "Plan & Procure",
+            desc: "Raise material indents directly from reorder thresholds and production BOM shortages, then issue approved vendor purchase orders.",
+            tags: ["Material Indents", "Vendor Quotes", "Purchase Orders", "Rate Contracts"],
+            inLabel: "Receives from Forecast & Stock",
+            inVal: "Minimum reorder alerts & open production material shortages",
+            liveVal: "Open PO commitments, vendor lead times & expected arrivals",
+            outLabel: "Hands off to Stage 02",
+            outVal: "Approved PO schedule ready for gate entry & GRN"
+        },
+        {
+            num: "02",
+            name: "Store & Track",
+            desc: "Record inward GRNs against POs, assign raw-material lot numbers, and maintain live bin-card balances across warehouses.",
+            tags: ["GRN & Gate Entry", "Lot & Batch Tracking", "Bin Cards", "Multi-Warehouse"],
+            inLabel: "Receives from Stage 01",
+            inVal: "Approved vendor POs & expected inward quantities",
+            liveVal: "Available stock, reserved lots & warehouse bin balances",
+            outLabel: "Hands off to Stage 03",
+            outVal: "Verified raw-material stock available for production allocation"
+        },
+        {
+            num: "03",
+            name: "Plan Production",
+            desc: "Convert customer orders or stock targets into multi-level BOMs, check material availability, and schedule factory work orders.",
+            tags: ["Multi-Level BOM", "MRP Run", "Capacity Planning", "Material Reservation"],
+            inLabel: "Receives from Stage 02 & 06",
+            inVal: "Confirmed sales orders & live warehouse stock balances",
+            liveVal: "BOM shortages, reserved raw-material lots & machine schedules",
+            outLabel: "Hands off to Stage 04",
+            outVal: "Approved BOM & reserved raw-material lots"
+        },
+        {
+            num: "04",
+            name: "Manufacture",
+            desc: "Execute in-house work orders and outsourced job-work across configured factory stages with live WIP visibility.",
+            tags: ["Work Orders", "Work Centres", "Job-Work Challans", "WIP Tracking"],
+            inLabel: "Receives from Stage 03",
+            inVal: "Approved BOM & reserved raw-material lots",
+            liveVal: "Work-centre progress & subcontracted stock",
+            outLabel: "Hands off to Stage 05",
+            outVal: "Completed batch ready for QC & costing"
+        },
+        {
+            num: "05",
+            name: "Inspect & Cost",
+            desc: "Run quality checks on finished batches, record scrap or rework, and roll up actual material, labour, and overhead costs.",
+            tags: ["QC Checklists", "Batch Costing", "Scrap & Rework", "COGS Rollup"],
+            inLabel: "Receives from Stage 04",
+            inVal: "Completed production batch & consumed material logs",
+            liveVal: "Pass/fail QC status & unit manufacturing cost",
+            outLabel: "Hands off to Stage 06",
+            outVal: "QC-approved finished goods ready for dispatch"
+        },
+        {
+            num: "06",
+            name: "Sell & Fulfil",
+            desc: "Manage field sales orders, allocate finished stock, and generate e-way bills, delivery challans, and GST tax invoices.",
+            tags: ["Sales Orders", "Field Check-Ins", "Dispatch & E-Way Bill", "GST Invoicing"],
+            inLabel: "Receives from Stage 05",
+            inVal: "QC-approved finished goods & batch pricing",
+            liveVal: "Order fulfilment status, dispatch tracking & receivables",
+            outLabel: "Hands off to Stage 07",
+            outVal: "Posted sales invoices, COGS & GST tax liabilities"
+        },
+        {
+            num: "07",
+            name: "Account & Report",
+            desc: "Post every operational transaction automatically into double-entry ledgers, payables, receivables, and GST-ready returns.",
+            tags: ["Double-Entry GL", "AR & AP Ledgers", "GSTR-1 & 3B", "Balance Sheet"],
+            inLabel: "Receives from Stages 01–06",
+            inVal: "GRN accruals, production costs & posted sales invoices",
+            liveVal: "Trial balance, cash flow & GST reconciliation",
+            outLabel: "Feeds Executive & Audit View",
+            outVal: "Audit-ready P&L, balance sheet & statutory filings"
+        }
+    ];
+
+    const nodes = document.querySelectorAll('.lifecycle-node');
+    const progressLine = document.getElementById('lifecycle-progress-line');
+    const titleEl = document.getElementById('stage-title');
+    const descEl = document.getElementById('stage-desc');
+    const tagsEl = document.getElementById('stage-tags');
+    const inLabelEl = document.getElementById('handoff-in-label');
+    const inValEl = document.getElementById('handoff-in-val');
+    const liveValEl = document.getElementById('handoff-live-val');
+    const outLabelEl = document.getElementById('handoff-out-label');
+    const outValEl = document.getElementById('handoff-out-val');
+
+    let currentStage = 0;
+    let rotateTimer = null;
+    const AUTO_INTERVAL_MS = 4500;
+    const USER_PAUSE_MS = 10000;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function scheduleNext(delayMs) {
+        if (prefersReducedMotion) return;
+        if (rotateTimer) clearTimeout(rotateTimer);
+
+        if (progressLine) {
+            const startPct = (currentStage / 6) * 86;
+            const nextIdx = (currentStage + 1) % stages.length;
+            const endPct = currentStage < 6 ? (nextIdx / 6) * 86 : 86;
+
+            progressLine.style.transition = 'none';
+            progressLine.style.width = startPct + '%';
+            // Force reflow so the browser registers the starting width before animating
+            void progressLine.offsetWidth;
+            progressLine.style.transition = `width ${delayMs}ms linear`;
+            progressLine.style.width = endPct + '%';
+        }
+
+        rotateTimer = setTimeout(() => {
+            const nextIdx = (currentStage + 1) % stages.length;
+            selectStage(nextIdx);
+            scheduleNext(AUTO_INTERVAL_MS);
+        }, delayMs);
+    }
+
+    function selectStage(idx) {
+        const s = stages[idx];
+        if (!s) return;
+        currentStage = idx;
+
+        nodes.forEach((btn, i) => {
+            const badge = btn.querySelector('.node-badge');
+            const label = btn.querySelector('.node-label');
+            const isActive = i === idx;
+            btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            if (isActive) {
+                badge.className = 'node-badge flex h-10 w-10 items-center justify-center rounded-full border border-[#075da2] bg-[#075da2] text-xs font-bold tabular-nums text-white transition-colors';
+                label.className = 'node-label mt-3 text-xs font-bold text-slate-900 transition-colors';
+            } else {
+                badge.className = 'node-badge flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-xs font-bold tabular-nums text-slate-600 group-hover:border-[#075da2] group-hover:text-[#075da2] transition-colors';
+                label.className = 'node-label mt-3 text-xs font-medium text-slate-600 group-hover:text-slate-900 transition-colors';
+            }
+        });
+
+        if (progressLine && prefersReducedMotion) {
+            progressLine.style.transition = 'width 300ms ease';
+            progressLine.style.width = ((idx / 6) * 86) + '%';
+        }
+
+        titleEl.textContent = s.num + ' / ' + s.name;
+        descEl.textContent = s.desc;
+        tagsEl.innerHTML = s.tags.map(t =>
+            '<span class="inline-flex items-center rounded-md border border-white/25 bg-white/10 px-3 py-1 text-xs font-medium text-white">' + t + '</span>'
+        ).join('');
+        inLabelEl.textContent = s.inLabel;
+        inValEl.textContent = s.inVal;
+        liveValEl.textContent = s.liveVal;
+        outLabelEl.textContent = s.outLabel;
+        outValEl.textContent = s.outVal;
+    }
+
+    nodes.forEach((btn, idx) => {
+        btn.addEventListener('click', () => {
+            selectStage(idx);
+            scheduleNext(USER_PAUSE_MS);
+        });
+    });
+
+    scheduleNext(AUTO_INTERVAL_MS);
+
+    // Build mobile accordion
+    const mobileContainer = document.getElementById('lifecycle-mobile-accordion');
+    if (mobileContainer) {
+        mobileContainer.innerHTML = stages.map((s, idx) => `
+            <div class="accordion-item">
+                <button type="button" aria-expanded="${idx === 0 ? 'true' : 'false'}" class="accordion-trigger w-full flex items-center justify-between px-5 py-4 text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#075da2]">
+                    <span class="flex items-center gap-3">
+                        <span class="flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold tabular-nums ${idx === 0 ? 'bg-[#075da2] text-white' : 'border border-slate-300 text-slate-600'}">${s.num}</span>
+                        <span class="text-sm font-bold text-slate-900">${s.name}</span>
+                    </span>
+                    <span class="accordion-icon text-slate-400 text-sm font-bold" aria-hidden="true">${idx === 0 ? '−' : '+'}</span>
+                </button>
+                <div class="accordion-body px-5 pb-5 space-y-4 ${idx === 0 ? '' : 'hidden'}">
+                    <p class="text-sm leading-relaxed text-slate-600">${s.desc}</p>
+                    <div class="flex flex-wrap gap-1.5">
+                        ${s.tags.map(t => `<span class="inline-flex items-center rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] font-medium text-slate-700">${t}</span>`).join('')}
+                    </div>
+                    <div class="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] divide-y divide-[#E2E8F0] text-xs">
+                        <div class="px-3.5 py-2.5"><span class="font-bold uppercase tracking-wider text-slate-600 block">${s.inLabel}</span><span class="font-semibold text-slate-900">${s.inVal}</span></div>
+                        <div class="px-3.5 py-2.5"><span class="font-bold uppercase tracking-wider text-[#075da2] block">Updates in Real Time</span><span class="font-semibold text-slate-900">${s.liveVal}</span></div>
+                        <div class="px-3.5 py-2.5"><span class="font-bold uppercase tracking-wider text-slate-600 block">${s.outLabel}</span><span class="font-semibold text-slate-900">${s.outVal}</span></div>
+                    </div>
+                </div>
+            </div>
+        `).join('');
+
+        mobileContainer.querySelectorAll('.accordion-trigger').forEach((trigger, idx) => {
+            trigger.addEventListener('click', () => {
+                const items = mobileContainer.querySelectorAll('.accordion-item');
+                items.forEach((item, i) => {
+                    const btn = item.querySelector('.accordion-trigger');
+                    const body = item.querySelector('.accordion-body');
+                    const badge = btn.querySelector('span span:first-child');
+                    const icon = btn.querySelector('.accordion-icon');
+                    const open = i === idx && body.classList.contains('hidden');
+                    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                    body.classList.toggle('hidden', !open);
+                    badge.className = 'flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold tabular-nums ' + (open ? 'bg-[#075da2] text-white' : 'border border-slate-300 text-slate-600');
+                    icon.textContent = open ? '−' : '+';
+                });
+            });
+        });
+    }
+})();
+</script>
+{% endblock %}

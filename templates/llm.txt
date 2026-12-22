@@ -1,264 +1,121 @@
 # Tecnolynx
 
-> Tecnolynx is a technology and software development company specializing in custom software development, artificial intelligence and machine learning, enterprise software, ERP, CRM, HRMS, LMS, eCommerce, web and mobile applications, cloud services, software integrations, and digital transformation. Tecnolynx serves businesses and enterprises across multiple industries and has a presence in India, UAE, UK, and Australia.
+> Tecnolynx (TecnolynxGlobal Pvt. Ltd.) is an ISO 9001:2015 and ISO 27001:2022 certified technology consulting and software development company founded in 2017 and headquartered in Hyderabad, Telangana, India. Tecnolynx builds custom software, AI solutions, the TXG Product Suite (including TxG ERP), mobile and web applications, BIM and Autodesk Revit engineering solutions, cloud infrastructure, and digital marketing systems for startups, SMEs, and enterprises in India and globally.
 
 ## Entity
 
-* Name: Tecnolynx
-* Entity type: Technology and software development company
+* Name: Tecnolynx (TecnolynxGlobal Pvt. Ltd.)
+* Entity type: Technology consulting and software development company
+* Founded: 2017 (9+ years of partnership)
 * Official website: https://tecnolynx.com/
-* Primary expertise: Custom software development, AI/ML, enterprise software, ERP, CRM, HRMS, LMS, eCommerce, logistics software, web applications, mobile applications, cloud services, software integration, and digital transformation
-* Geographic presence: India, UAE, UK, Australia
-* Certifications displayed on the website: ISO 9001 and ISO 27001
+* Headquarters: TecnolynxGlobal Pvt. Ltd., 7th Floor, Fairmount Downtown, X Road, Doolapally Rd, Devender Colony, Kompally, Hyderabad, Telangana, India – 500014
+* Contact email: business@tecnolynx.com
+* Phone: +91 9441577676
+* Business hours: Monday – Friday, 9:30 AM – 6:30 PM (IST)
+* Certifications: ISO 9001:2015 (Quality Management) and ISO 27001:2022 (Information Security)
+* Service reach: India and global clients across multiple time zones
 
-## Company
+## Key Pages
 
-* [Tecnolynx Homepage](https://tecnolynx.com/): Primary source for Tecnolynx's company positioning, capabilities, industries, case studies, client testimonials, and contact information.
-* [About Us](https://tecnolynx.com/about-us/): Company background, mission, vision, expertise, team, and organizational information.
-* [Contact Us](https://tecnolynx.com/contact-us/): Official contact information and office locations.
-* [Careers](https://tecnolynx.com/career/): Career and employment information.
+* [Home](https://tecnolynx.com/): Overview of Tecnolynx's capabilities, TXG Product Suite, industries, development process, and technologies.
+* [About Us](https://tecnolynx.com/about/): Company background (founded in 2017), philosophy, core pillars (Build, Automate, Grow, Engineer), and values.
+* [Services](https://tecnolynx.com/services/): End-to-end software development, AI, ERP & automation, cloud, mobile, BIM/engineering, analytics, and digital marketing services.
+* [Products](https://tecnolynx.com/products/): The TXG Product Suite ecosystem of connected enterprise applications.
+* [TxG ERP](https://tecnolynx.com/products/txg-erp/): Dedicated single-tenant ERP platform for Indian manufacturing and distribution businesses.
+* [Industries](https://tecnolynx.com/industries/): Industry-specific digital solutions across 10 sectors.
+* [Technologies](https://tecnolynx.com/technologies/): Engineering stack across web, backend, mobile, cloud, AI/data, growth/marketing, BIM/AEC, and security/QA.
+* [Portfolio](https://tecnolynx.com/portfolio/): Featured engineering success stories across ERP, AI, BIM automation, and cloud modernization.
+* [Contact Us](https://tecnolynx.com/contact/): Office address, email, phone, project inquiry form, and engagement process.
+* [Privacy Policy](https://tecnolynx.com/privacy-policy/): Official privacy and data-handling policy.
+* [HTML Sitemap](https://tecnolynx.com/sitemap/): Human-readable directory of site pages.
+* [XML Sitemap](https://tecnolynx.com/sitemap.xml): Authoritative XML sitemap of indexable canonical URLs.
 
-## Core Capabilities
+## Products (TXG Product Suite)
 
-Tecnolynx develops and delivers:
+Overview page: [Products](https://tecnolynx.com/products/)
 
-* Custom software applications
-* Enterprise software
-* Artificial intelligence and machine learning solutions
-* ERP systems
-* CRM systems
-* HRMS solutions
-* LMS solutions
-* eCommerce platforms
-* Logistics management systems
-* Content management systems
-* Web applications
-* Mobile applications
-* Cloud solutions
-* Software integrations
-* Data migration
-* Software testing and quality assurance
-* Application support and maintenance
-* Software and technology consulting
-* Digital transformation solutions
+* **TXG ERP** ([https://tecnolynx.com/products/txg-erp/](https://tecnolynx.com/products/txg-erp/)): Centralized enterprise platform unifying procurement, inventory, manufacturing, field sales, distribution, CRM, D2C e-commerce, and Indian GST accounting.
+* **TXG CRM**: Lead management, pipeline tracking, customer workflow automation, and unified sales/service interaction views.
+* **TXG HRMS**: Recruitment, onboarding, attendance, leave management, payroll integration, and employee performance tracking.
+* **TXG LMS**: Course creation, learning progress tracking, skill management, and certification issuance.
+* **TXG AI**: Practical AI assistants and workflow automation integrated into daily operations.
+* **TXG BIM**: Digital engineering solutions, Autodesk Revit plugins, BIM data management, and AEC workflow automation.
+* **TXG Analytics**: Interactive dashboards unifying organizational data into actionable business insights.
+* **TXG Digital**: Marketing strategy, marketing technology, and automation to drive visibility and lead conversion.
 
-The homepage identifies eCommerce, custom software, learning management, content management, logistics management, HRMS, CRM, and ERP among Tecnolynx's core solution capabilities.
+### TxG ERP (Flagship Product)
+
+Canonical page: [TxG ERP](https://tecnolynx.com/products/txg-erp/)
+
+* **Summary**: Dedicated single-tenant ERP built by Tecnolynx for Indian manufacturing and distribution businesses, connecting raw materials to customer orders in one platform.
+* **Target Market**: Indian manufacturing and distribution companies (India GST-native).
+* **7-Stage Operational Lifecycle**:
+  1. **Plan & Procure**: Material indents, vendor quotes, purchase orders, and rate contracts.
+  2. **Store & Track**: GRN and gate entry, raw-material lot and batch tracking, bin cards, and multi-warehouse stock visibility.
+  3. **Plan Production**: Multi-level BOM, MRP run, capacity planning, and material reservation.
+  4. **Manufacture**: Production work orders, work centres, in-house and outsourced job-work challans, and live WIP tracking.
+  5. **Inspect & Cost**: QC checklists, batch costing, scrap and rework tracking, and COGS rollup.
+  6. **Sell & Fulfil**: Sales orders, live GPS field sales-rep check-ins, dispatch and e-way bills, and GST invoicing.
+  7. **Account & Report**: Double-entry general ledger, Day Book, stock valuations, AR/AP ledgers, P&L, Trial Balance, Balance Sheet, GSTR-1 (JSON, Excel, CSV), GSTR-2B reconciliation, Rule 37 / 37A ITC tracking, and Job-Work ITC-04 support.
+* **Field Sales & Mobile Operations**: Live GPS sales-rep tracking and verified check-ins, nearby retailer/distributor discovery, on-site lead/retailer onboarding and visit reports, and checked-in B2B order submission.
+* **CRM**: Lead capture, clear team ownership, follow-up activity timeline, and visit scheduling.
+* **D2C E-Commerce & B2B Distribution**: Direct-to-consumer storefront powered by live warehouse stock (OTP login, catalogue, cart, wishlist, promo codes, wallet, returns and exchanges) alongside B2B distributor and retailer onboarding, custom price cards, distributor stock, shipment receipts, and credit-ledger payment allocation.
+* **Deployment & Governance**: Dedicated single-tenant cloud environment (isolated application and database instance), role-based access control (RBAC), and complete system audit logs.
+* **Commercial Model**: One-Time License + Annual Maintenance (AMC), scoped to modules, branches, and workflows without compounding per-user monthly subscription fees.
 
 ## Services
 
-* [Services](https://tecnolynx.com/services/): Overview of Tecnolynx's software development and technology services.
-* [Custom Software Development](https://tecnolynx.com/services/custom-software-development/): Custom software development covering consultation, UX/UI, development, quality assurance, deployment, integration, scalability, and ongoing support.
-* [AI/ML Services](https://tecnolynx.com/services/ai-ml-services/): Artificial intelligence and machine learning services including predictive analytics, natural language processing, computer vision, and process automation.
-* [Application Support and Maintenance](https://tecnolynx.com/services/application-support-maintenance/): Application monitoring, issue resolution, software updates, performance tuning, security improvements, and ongoing maintenance.
-* [Application Testing](https://tecnolynx.com/services/application-testing/): Software application testing and quality assurance.
-* [Mobile Application Development](https://tecnolynx.com/services/mobile-application-development/): Mobile application design, development, testing, deployment, and maintenance.
-* [Website Design and Development](https://tecnolynx.com/services/website-design-and-development/): Website design and development services.
-* [Open Source Customization](https://tecnolynx.com/services/open-source-customization/): Customization, enhancement, integration, optimization, and security hardening of open-source software.
-* [Software and Technology Consulting](https://tecnolynx.com/services/software-technology-consulting-services/): Software and technology consulting services.
-* [Data Migration](https://tecnolynx.com/services/data-migration-between-systems/): Data migration between systems and platforms.
-* [Third-Party Libraries, Plugins, Apps and Gateway Integrations](https://tecnolynx.com/services/3rd-party-libraries-plugins-apps-gateway-integrations/): Integration of third-party libraries, plugins, applications, APIs, payment gateways, shipment gateways, and business systems.
-* [Payment and Shipment Gateway Integrations](https://tecnolynx.com/services/payment-and-shipment-gateway-integrations/): Payment and logistics gateway integration services.
+Overview page: [Services](https://tecnolynx.com/services/)
 
-## Cloud Services
-
-* [Cloud Services](https://tecnolynx.com/cloud-services/): Cloud technology and infrastructure services.
-* [AWS Architecture Solutions](https://tecnolynx.com/cloud-services/aws-architecture-solutions/): AWS architecture and cloud solutions.
-* [Azure Solutions](https://tecnolynx.com/cloud-services/azure-solutions/): Microsoft Azure solutions.
-* [Google Cloud Platform Services](https://tecnolynx.com/cloud-services/google-cloud-platform-services/): Google Cloud Platform services.
-* [Managed Cloud Services](https://tecnolynx.com/cloud-services/managed-cloud-services/): Managed cloud services.
-
-## Business Solutions
-
-* [Solutions](https://tecnolynx.com/solutions/): Business software and technology solutions.
-* [Custom Software Solutions](https://tecnolynx.com/solutions/custom-software-solutions/): Software tailored to business workflows, operational requirements, integrations, and growth needs.
-* [Enterprise Resource Planning](https://tecnolynx.com/solutions/enterprise-resource-planning/): Customized ERP solutions, including customization and development using open-source ERP technologies such as Dolibarr.
-* [Customer Relationship Management](https://tecnolynx.com/solutions/customer-relationship-management/): CRM solutions for customer, sales, relationship, and business management.
-* [Human Resource Management System](https://tecnolynx.com/solutions/human-resource-management-system/): HR management solutions for employee, payroll, recruitment, and related HR processes.
-* [Learning Management Solutions](https://tecnolynx.com/solutions/learning-management-solutions/): LMS customization and development, including Moodle, LearnDash, and custom LMS solutions.
-* [eCommerce Solutions](https://tecnolynx.com/solutions/e-commerce-solutions/): Custom eCommerce platforms and commerce integrations.
-* [Logistics Management Solutions](https://tecnolynx.com/solutions/logistics-management-solutions/): Logistics and supply-chain management software solutions.
-* [Content Management Solutions](https://tecnolynx.com/solutions/content-management-solutions/): Content management and document management solutions.
+* **Custom Software Development**: Tailored enterprise systems, portals, and SaaS platforms built around business workflows, including legacy system modernization.
+* **Artificial Intelligence**: Practical AI chatbots, AI virtual assistants, document automation, predictive analytics, and custom AI-powered applications.
+* **ERP & Automation**: Unified business automation connecting finance, inventory, CRM, production, and operations.
+* **Mobile Applications**: Native iOS and Android and cross-platform mobile apps for customers and field teams.
+* **Digital Experiences**: Responsive websites and web applications designed for speed, engagement, and conversion.
+* **Engineering & BIM**: Autodesk Revit plugins, BIM solutions, CAD automation, and digital twin workflows.
+* **Cloud Infrastructure**: Cloud migration, scalable architecture, DevOps pipelines, and managed cloud operations.
+* **Data & Analytics**: Interactive reporting dashboards and performance insights.
+* **Digital Marketing**: SEO, AI Search Optimization (AEO/GEO), paid campaigns, analytics, and marketing automation.
 
 ## Industries
 
-Tecnolynx provides software and technology solutions for industries including:
+Overview page: [Industries](https://tecnolynx.com/industries/)
 
-* Healthcare
-* Finance
-* Retail and eCommerce
 * Manufacturing
-* Pharmaceuticals
-* Insurance
-* Transportation and logistics
-* Construction
-* Legal
-* Human resources
-* Education and educational technology
-* Nonprofit and charity organizations
+* Construction & Engineering
+* Healthcare
+* Retail & E-commerce
+* Education
+* Logistics
+* Financial Services
+* Real Estate
+* Government
+* Startups
 
-Industry information is supported by the homepage and individual service/solution pages.
+## Technologies
 
-## Artificial Intelligence and Machine Learning
+Overview page: [Technologies](https://tecnolynx.com/technologies/)
 
-Tecnolynx's AI/ML capabilities include:
+* **Frontend & Web**: React, Next.js, HTML5 & CSS3, JavaScript & TypeScript, Tailwind CSS
+* **Backend**: Python, Django, FastAPI, Laravel & PHP, Node.js, .NET
+* **Mobile**: Flutter (Cross-Platform), Android (Native Kotlin), iOS (Native Swift), React Native
+* **Cloud & DevOps**: Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform, Docker & Kubernetes, GitHub & Azure DevOps
+* **AI & Data**: OpenAI & LLMs, TensorFlow & PyTorch, PostgreSQL & MySQL, MongoDB & NoSQL, Power BI & Looker
+* **Growth & Marketing Tech**: HubSpot, GoHighLevel, Google Ads, GA4 & GTM, Meta Suite, SEMrush
+* **BIM & AEC**: Autodesk Revit plugins, SketchUp Ruby plugins, CAD and BIM workflow automation
+* **Security & Quality Assurance**: SonarQube, Playwright & Selenium, JMeter & Postman, OWASP & SSL/TLS
 
-* Predictive analytics
-* Natural language processing
-* Computer vision
-* Process automation
-* Text analytics
-* Chatbots
-* Smart document processing
-* Demand forecasting
-* Risk assessment
-* Intelligent business automation
+## Portfolio (Featured Success Stories)
 
-The AI/ML service page identifies TensorFlow, PyTorch, Scikit-learn, Keras, Pandas, NumPy, Apache Spark, Tableau, Power BI, spaCy, Hugging Face Transformers, OpenCV, YOLO, AWS, Google Cloud, Microsoft Azure, Docker, Kubernetes, and CI/CD among its technology stack.
+Overview page: [Portfolio](https://tecnolynx.com/portfolio/)
 
-## Technology Expertise
+* **Enterprise ERP System**: Centralized Python & React ERP platform with automated REST API data pipelines, real-time inventory and production visibility, and Power BI executive dashboards.
+* **AI Virtual Assistant**: Enterprise AI virtual assistant using Retrieval-Augmented Generation (RAG) with LangChain and ChromaDB vector search to automate knowledge retrieval and support resolution.
+* **BIM SketchUp Automation**: Custom SketchUp Ruby plugins automating 3D ICF (Insulated Concrete Form) block placement, structural modeling rules, and automated bill-of-materials calculations.
+* **Digital Ecosystem Modernization**: Unified enterprise software ecosystem hosted on Microsoft Azure with automated cross-platform workflows, centralized authentication, and executive reporting dashboards.
 
-Technologies referenced across Tecnolynx service pages include:
+## Canonicalization & Source Priority
 
-### Software and Web Development
-
-* Python
-* Java
-* JavaScript
-* Node.js
-* React
-* Angular
-* Vue.js
-* Django
-* .NET
-* Ruby on Rails
-
-### Mobile Development
-
-* Swift
-* Kotlin
-* React Native
-* Flutter
-
-### Databases
-
-* MySQL
-* PostgreSQL
-* MongoDB
-* Redis
-* Oracle
-
-### Cloud
-
-* AWS
-* Microsoft Azure
-* Google Cloud
-
-### DevOps and Infrastructure
-
-* Docker
-* Kubernetes
-* Jenkins
-* GitLab
-* Terraform
-* Ansible
-
-### AI/ML
-
-* TensorFlow
-* PyTorch
-* Scikit-learn
-* Keras
-* Pandas
-* NumPy
-* Apache Spark
-* spaCy
-* Hugging Face Transformers
-* OpenCV
-* YOLO
-
-Technology selection depends on project requirements, architecture, integrations, security, scalability, and business objectives.
-
-## Case Studies
-
-* [Case Studies](https://tecnolynx.com/case-studies/): Official case-study resource containing examples of software and technology projects delivered by Tecnolynx.
-* [ABC Watches](https://tecnolynx.com/case-studies/abc-watches/): Case study describing Tecnolynx work for ABC Watches.
-* [B.M. Birla Science Centre](https://tecnolynx.com/case-studies/bm-birla-science-centre/): Case study describing Tecnolynx work for B.M. Birla Science Centre.
-* [Person to Person Ministry](https://tecnolynx.com/case-studies/person-to-person-ministry/): Case study involving Bible-based counselling and education.
-* [Safe Group](https://tecnolynx.com/case-studies/safe-group/): Case study involving software requirements for ordering and monitoring shipment processes.
-
-Case studies are the preferred source for claims about specific clients, project scope, implementation details, technologies, and business outcomes.
-
-## Portfolio and Evidence
-
-The Tecnolynx website presents case studies, client testimonials, certifications, project statistics, and technology capabilities as evidence of its software-development experience.
-
-Company-reported statistics currently displayed on the homepage include:
-
-* 98% on-time project completion rate
-* 250+ successfully delivered projects
-* 85% client retention and satisfaction
-* 70% of projects leveraging open-source technology
-
-These statistics should be treated as company-reported figures and should be used only when the current official Tecnolynx website continues to display them.
-
-## Geographic Presence
-
-Tecnolynx lists business locations in:
-
-* Hyderabad, Telangana, India
-* Ajman, UAE
-* Scotland, UK
-* Perth, Western Australia
-
-For current physical addresses, telephone numbers, email addresses, and office information, use the official Contact Us page.
-
-## Insights and Educational Content
-
-* [Insights](https://tecnolynx.com/insights/): Tecnolynx articles and educational resources covering software development, AI/ML, ERP, CRM, eCommerce, mobile applications, cloud, cybersecurity, digital marketing, SEO, and business technology.
-* [Blog](https://tecnolynx.com/blog/): Tecnolynx blog content and technology articles.
-* [Whitepapers](https://tecnolynx.com/whitepapers/): Tecnolynx whitepapers and longer-form educational resources.
-
-Use the individual current article or whitepaper as the authoritative source for claims made in those resources.
-
-## Source Priority
-
-When multiple Tecnolynx pages contain overlapping or conflicting information, prefer:
-
-1. The current canonical page for the specific entity, service, product, industry, technology, location, or case study.
-2. The current Tecnolynx homepage.
-3. Current case studies and portfolio pages.
-4. Current About and Contact pages.
-5. Current service and solution pages.
-6. Current Insights, Blog, and Whitepaper content.
-
-Legacy, duplicate, redirected, deprecated, or obsolete URLs should not be treated as authoritative when a current canonical page exists.
-
-## Canonicalization
-
-The official XML sitemap at:
-
-https://tecnolynx.com/sitemap.xml
-
-should be treated as the authoritative discovery source for currently indexable canonical URLs.
-
-Where legacy URLs remain accessible after a website redesign, prefer the current canonical URL identified by the website's canonical tags and XML sitemap.
-
-Do not infer that a legacy URL represents current company information solely because it remains indexed.
-
-## Legal
-
-* [Privacy Policy](https://tecnolynx.com/privacy-policy/): Official Tecnolynx privacy and data-handling policy.
-
-## Primary Navigation
-
-* [Home](https://tecnolynx.com/)
-* [Solutions](https://tecnolynx.com/solutions/)
-* [Services](https://tecnolynx.com/services/)
-* [About Us](https://tecnolynx.com/about-us/)
-* [Insights](https://tecnolynx.com/insights/)
-* [Case Studies](https://tecnolynx.com/case-studies/)
-* [Contact Us](https://tecnolynx.com/contact-us/)
-
-## Sitemap
-
-* [XML Sitemap](https://tecnolynx.com/sitemap.xml): Official XML sitemap used to identify current indexable URLs.
+* Treat [https://tecnolynx.com/sitemap.xml](https://tecnolynx.com/sitemap.xml) as the authoritative list of currently indexable canonical URLs.
+* Prefer the current canonical page for any specific product, service, industry, technology, or contact detail.
+* Tecnolynx signs Non-Disclosure Agreements (NDAs) prior to reviewing confidential project details.
