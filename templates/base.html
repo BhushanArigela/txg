@@ -132,7 +132,7 @@
     
     <!-- Navigation Bar -->
     <div class="fixed w-full top-0 sm:top-4 z-50 transition-all duration-500 px-0 sm:px-5 lg:px-8 pointer-events-none" id="navbar-wrapper">
-        <nav id="navbar" class="relative pointer-events-auto mx-auto max-w-[86rem] bg-white/85 backdrop-blur-xl sm:border sm:border-white/70 shadow-[0_8px_32px_rgba(0,0,0,0.05)] sm:rounded-2xl transition-all duration-300" aria-label="Main navigation">
+        <nav id="navbar" class="relative pointer-events-auto mx-auto max-w-[86rem] bg-white sm:border sm:border-slate-200/80 shadow-[0_8px_32px_rgba(0,0,0,0.05)] sm:rounded-2xl transition-all duration-300" aria-label="Main navigation">
             <div class="px-4 sm:px-6 lg:px-8">
                 <div class="flex justify-between items-center h-[76px] sm:h-[80px]">
                     
@@ -158,8 +158,8 @@
                         </a>
 
                         <!-- Products -->
-                        <a href="{% url 'master:products' %}" class="nav-link group relative px-3 xl:px-4 py-2 rounded-full text-[12px] xl:text-[13px] font-bold uppercase tracking-wider transition-all duration-300 {% if url_name == 'products' %}bg-[#EE314D]/[0.07] text-[#EE314D] shadow-sm{% else %}text-slate-600 hover:text-[#EE314D] hover:bg-[#EE314D]/5{% endif %}">
-                            <span class="absolute -top-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#EE314D] transition-all duration-300 {% if url_name == 'products' %}opacity-100 scale-100{% else %}opacity-0 scale-50 group-hover:opacity-100 group-hover:scale-100{% endif %}"></span>
+                        <a href="{% url 'master:products' %}" class="nav-link group relative px-3 xl:px-4 py-2 rounded-full text-[12px] xl:text-[13px] font-bold uppercase tracking-wider transition-all duration-300 {% if url_name == 'products' or url_name == 'txg_erp' %}bg-[#EE314D]/[0.07] text-[#EE314D] shadow-sm{% else %}text-slate-600 hover:text-[#EE314D] hover:bg-[#EE314D]/5{% endif %}">
+                            <span class="absolute -top-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-[#EE314D] transition-all duration-300 {% if url_name == 'products' or url_name == 'txg_erp' %}opacity-100 scale-100{% else %}opacity-0 scale-50 group-hover:opacity-100 group-hover:scale-100{% endif %}"></span>
                             Products
                         </a>
 
@@ -211,12 +211,12 @@
             </div>
 
             <!-- Mobile Menu (Hidden by default) -->
-            <div class="hidden border-t border-gray-100/50 bg-white/95 backdrop-blur-2xl sm:rounded-b-2xl shadow-xl overflow-hidden absolute w-full left-0 top-full mt-0" id="mobile-menu">
+            <div class="hidden border-t border-slate-200/80 bg-white sm:rounded-b-2xl shadow-xl overflow-hidden absolute w-full left-0 top-full mt-0" id="mobile-menu">
                 <div class="px-4 py-6 space-y-1.5">
                     {% with request.resolver_match.url_name as url_name %}
                     <a href="{% url 'master:home' %}" class="block px-4 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-colors {% if url_name == 'home' %}bg-red-50 text-[#EE314D]{% else %}text-slate-700 hover:bg-slate-50{% endif %}">Home</a>
                     <a href="{% url 'master:services' %}" class="block px-4 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-colors {% if url_name == 'services' %}bg-red-50 text-[#EE314D]{% else %}text-slate-700 hover:bg-slate-50{% endif %}">Services</a>
-                    <a href="{% url 'master:products' %}" class="block px-4 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-colors {% if url_name == 'products' %}bg-red-50 text-[#EE314D]{% else %}text-slate-700 hover:bg-slate-50{% endif %}">Products</a>
+                    <a href="{% url 'master:products' %}" class="block px-4 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-colors {% if url_name == 'products' or url_name == 'txg_erp' %}bg-red-50 text-[#EE314D]{% else %}text-slate-700 hover:bg-slate-50{% endif %}">Products</a>
                     <a href="{% url 'master:industries' %}" class="block px-4 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-colors {% if url_name == 'industries' %}bg-red-50 text-[#EE314D]{% else %}text-slate-700 hover:bg-slate-50{% endif %}">Industries</a>
                     <a href="{% url 'master:technologies' %}" class="block px-4 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-colors {% if url_name == 'technologies' %}bg-red-50 text-[#EE314D]{% else %}text-slate-700 hover:bg-slate-50{% endif %}">Technologies</a>
                     <a href="{% url 'master:portfolio' %}" class="block px-4 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-colors {% if url_name == 'portfolio' %}bg-red-50 text-[#EE314D]{% else %}text-slate-700 hover:bg-slate-50{% endif %}">Portfolio</a>
@@ -489,13 +489,11 @@
                 window.requestAnimationFrame(function() {
                     let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
                     
-                    // Glassmorphism effect on scroll
+                    // Subtle elevation on scroll while keeping navbar fully opaque
                     if (scrollTop > 20) {
-                        navbar.classList.add('bg-white/60', 'backdrop-blur-2xl', 'shadow-md', 'border-white/50');
-                        navbar.classList.remove('bg-white', 'border-transparent');
+                        navbar.classList.add('shadow-md', 'sm:border-slate-200');
                     } else {
-                        navbar.classList.add('bg-white', 'border-transparent');
-                        navbar.classList.remove('bg-white/60', 'backdrop-blur-2xl', 'shadow-md', 'border-white/50');
+                        navbar.classList.remove('shadow-md', 'sm:border-slate-200');
                     }
 
                     // Hide/show logic based on scroll direction

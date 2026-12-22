@@ -63,6 +63,17 @@ Canonical page: [TxG ERP](https://tecnolynx.com/products/txg-erp/)
 * **Deployment & Governance**: Dedicated single-tenant cloud environment (isolated application and database instance), role-based access control (RBAC), and complete system audit logs.
 * **Commercial Model**: One-Time License + Annual Maintenance (AMC), scoped to modules, branches, and workflows without compounding per-user monthly subscription fees.
 
+#### TxG ERP Frequently Asked Questions
+
+* **How is TxG ERP different from running Tally alongside Excel sheets and WhatsApp?** TxG ERP connects procurement, multi-warehouse inventory, BOM and job-work manufacturing, live GPS field sales, D2C and B2B orders, and double-entry Indian GST accounting in one database so every operational entry updates stock and financial ledgers automatically.
+* **Does TxG ERP handle Indian GST filings, GSTR-2B reconciliation, and Job-Work ITC-04?** Yes. It supports GSTR-1 exports (JSON, Excel, CSV), GSTR-2B purchase reconciliation, Rule 37 and Rule 37A ITC tracking, Job-Work ITC-04 reporting, e-way bills, and automated double-entry posting into Day Book, P&L, Trial Balance, and Balance Sheet.
+* **How does the One-Time License plus Annual Maintenance (AMC) pricing model work?** Businesses pay a one-time software license scoped to modules, branches, and workflows, followed by an Annual Maintenance Contract (AMC) for technical support, updates, and dedicated cloud upkeep without compounding per-user monthly fees.
+* **Can businesses start with selected modules and add others later?** Yes. TxG ERP is modular on a single shared backbone, allowing phased rollout starting with Inventory, Field Sales, and GST Accounting and adding Manufacturing, CRM, or D2C E-Commerce later.
+* **Does TxG ERP support multi-level BOM, subcontracted job-work, and multiple warehouses?** Yes. It supports multi-level BOMs, MRP shortage checks, raw-material lot reservation, in-house work orders and outsourced job-work challans, QC checklists, scrap and rework tracking, and batch costing across multiple warehouses and bin cards.
+* **How does live GPS field sales-rep tracking work on mobile?** Reps use the mobile app to check in at outlets with verified GPS coordinates, discover nearby retailers, onboard new outlets, submit visit reports, and place live B2B orders on site while managers track routes and orders in real time.
+* **Is business data hosted on a shared server or a dedicated environment?** Every deployment runs on a dedicated single-tenant cloud instance with an isolated database, role-based access control (RBAC), and complete audit logs.
+* **Can existing masters and opening balances be migrated from Tally or spreadsheets?** Yes. The Tecnolynx onboarding team assists with migrating item masters, vendor and customer lists, BOMs, warehouse opening stock, and ledger opening balances from Tally or Excel.
+
 ## Services
 
 Overview page: [Services](https://tecnolynx.com/services/)
