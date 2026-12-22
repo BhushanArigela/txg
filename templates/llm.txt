@@ -21,7 +21,7 @@
 * [About Us](https://tecnolynx.com/about/): Company background (founded in 2017), philosophy, core pillars (Build, Automate, Grow, Engineer), and values.
 * [Services](https://tecnolynx.com/services/): End-to-end software development, AI, ERP & automation, cloud, mobile, BIM/engineering, analytics, and digital marketing services.
 * [Products](https://tecnolynx.com/products/): The TXG Product Suite ecosystem of connected enterprise applications.
-* [TxG ERP](https://tecnolynx.com/products/txg-erp/): Dedicated single-tenant ERP platform for Indian manufacturing and distribution businesses.
+* [TxG ERP](https://tecnolynx.com/products/txg-erp/): ERP platform for global manufacturing and distribution businesses.
 * [Industries](https://tecnolynx.com/industries/): Industry-specific digital solutions across 10 sectors.
 * [Technologies](https://tecnolynx.com/technologies/): Engineering stack across web, backend, mobile, cloud, AI/data, growth/marketing, BIM/AEC, and security/QA.
 * [Portfolio](https://tecnolynx.com/portfolio/): Featured engineering success stories across ERP, AI, BIM automation, and cloud modernization.
@@ -34,7 +34,7 @@
 
 Overview page: [Products](https://tecnolynx.com/products/)
 
-* **TXG ERP** ([https://tecnolynx.com/products/txg-erp/](https://tecnolynx.com/products/txg-erp/)): Centralized enterprise platform unifying procurement, inventory, manufacturing, field sales, distribution, CRM, D2C e-commerce, and Indian GST accounting.
+* **TXG ERP** ([https://tecnolynx.com/products/txg-erp/](https://tecnolynx.com/products/txg-erp/)): Centralized enterprise platform unifying procurement, inventory, manufacturing, field sales, distribution, CRM, D2C e-commerce, and operational accounting.
 * **TXG CRM**: Lead management, pipeline tracking, customer workflow automation, and unified sales/service interaction views.
 * **TXG HRMS**: Recruitment, onboarding, attendance, leave management, payroll integration, and employee performance tracking.
 * **TXG LMS**: Course creation, learning progress tracking, skill management, and certification issuance.
@@ -47,32 +47,31 @@ Overview page: [Products](https://tecnolynx.com/products/)
 
 Canonical page: [TxG ERP](https://tecnolynx.com/products/txg-erp/)
 
-* **Summary**: Dedicated single-tenant ERP built by Tecnolynx for Indian manufacturing and distribution businesses, connecting raw materials to customer orders in one platform.
-* **Target Market**: Indian manufacturing and distribution companies (India GST-native).
+* **Summary**: ERP platform built by Tecnolynx for global manufacturing and distribution businesses, connecting raw materials to customer orders in one platform.
+* **Target Market**: Global manufacturing and distribution companies.
 * **7-Stage Operational Lifecycle**:
   1. **Plan & Procure**: Material indents, vendor quotes, purchase orders, and rate contracts.
   2. **Store & Track**: GRN and gate entry, raw-material lot and batch tracking, bin cards, and multi-warehouse stock visibility.
   3. **Plan Production**: Multi-level BOM, MRP run, capacity planning, and material reservation.
-  4. **Manufacture**: Production work orders, work centres, in-house and outsourced job-work challans, and live WIP tracking.
+  4. **Manufacture**: Production work orders, work centres, in-house and outsourced subcontracting orders, and live WIP tracking.
   5. **Inspect & Cost**: QC checklists, batch costing, scrap and rework tracking, and COGS rollup.
-  6. **Sell & Fulfil**: Sales orders, live GPS field sales-rep check-ins, dispatch and e-way bills, and GST invoicing.
-  7. **Account & Report**: Double-entry general ledger, Day Book, stock valuations, AR/AP ledgers, P&L, Trial Balance, Balance Sheet, GSTR-1 (JSON, Excel, CSV), GSTR-2B reconciliation, Rule 37 / 37A ITC tracking, and Job-Work ITC-04 support.
+  6. **Sell & Fulfil**: Sales orders, live GPS field sales-rep check-ins, dispatch and delivery notes, and tax invoicing.
+  7. **Account & Report**: Double-entry general ledger, Day Book, stock valuations, AR/AP ledgers, bank reconciliation, P&L, Trial Balance, Balance Sheet, and tax-ready exports (JSON, Excel, CSV).
 * **Field Sales & Mobile Operations**: Live GPS sales-rep tracking and verified check-ins, nearby retailer/distributor discovery, on-site lead/retailer onboarding and visit reports, and checked-in B2B order submission.
 * **CRM**: Lead capture, clear team ownership, follow-up activity timeline, and visit scheduling.
 * **D2C E-Commerce & B2B Distribution**: Direct-to-consumer storefront powered by live warehouse stock (OTP login, catalogue, cart, wishlist, promo codes, wallet, returns and exchanges) alongside B2B distributor and retailer onboarding, custom price cards, distributor stock, shipment receipts, and credit-ledger payment allocation.
-* **Deployment & Governance**: Dedicated single-tenant cloud environment (isolated application and database instance), role-based access control (RBAC), and complete system audit logs.
-* **Commercial Model**: One-Time License + Annual Maintenance (AMC), scoped to modules, branches, and workflows without compounding per-user monthly subscription fees.
+* **Governance & Security**: Role-based access control (RBAC) and complete system audit logs.
+* **Commercial Model**: One-Time License + Annual Support & Maintenance, scoped to modules, branches, and workflows without compounding per-user monthly subscription fees.
 
 #### TxG ERP Frequently Asked Questions
 
-* **How is TxG ERP different from running Tally alongside Excel sheets and WhatsApp?** TxG ERP connects procurement, multi-warehouse inventory, BOM and job-work manufacturing, live GPS field sales, D2C and B2B orders, and double-entry Indian GST accounting in one database so every operational entry updates stock and financial ledgers automatically.
-* **Does TxG ERP handle Indian GST filings, GSTR-2B reconciliation, and Job-Work ITC-04?** Yes. It supports GSTR-1 exports (JSON, Excel, CSV), GSTR-2B purchase reconciliation, Rule 37 and Rule 37A ITC tracking, Job-Work ITC-04 reporting, e-way bills, and automated double-entry posting into Day Book, P&L, Trial Balance, and Balance Sheet.
-* **How does the One-Time License plus Annual Maintenance (AMC) pricing model work?** Businesses pay a one-time software license scoped to modules, branches, and workflows, followed by an Annual Maintenance Contract (AMC) for technical support, updates, and dedicated cloud upkeep without compounding per-user monthly fees.
-* **Can businesses start with selected modules and add others later?** Yes. TxG ERP is modular on a single shared backbone, allowing phased rollout starting with Inventory, Field Sales, and GST Accounting and adding Manufacturing, CRM, or D2C E-Commerce later.
-* **Does TxG ERP support multi-level BOM, subcontracted job-work, and multiple warehouses?** Yes. It supports multi-level BOMs, MRP shortage checks, raw-material lot reservation, in-house work orders and outsourced job-work challans, QC checklists, scrap and rework tracking, and batch costing across multiple warehouses and bin cards.
+* **How is TxG ERP different from running disconnected accounting tools alongside spreadsheets and chat apps?** TxG ERP connects procurement, multi-warehouse inventory, BOM and subcontracted manufacturing, live GPS field sales, D2C and B2B orders, and double-entry operational accounting in one database so every operational entry updates stock and financial ledgers automatically.
+* **Does TxG ERP handle double-entry accounting, reconciliation, and tax-ready reporting?** Yes. It includes a full double-entry general ledger with automated posting into Day Book, AR and AP ledgers, bank reconciliation, stock valuations, P&L, Trial Balance, and Balance Sheet, along with structured exports (JSON, Excel, CSV) to support regional tax filings.
+* **How does the One-Time License plus Annual Support & Maintenance pricing model work?** Businesses pay a one-time software license scoped to modules, branches, and workflows, followed by an Annual Support & Maintenance plan for technical support, updates, and platform upkeep without compounding per-user monthly fees.
+* **Can businesses start with selected modules and add others later?** Yes. TxG ERP is modular on a single shared backbone, allowing phased rollout starting with Inventory, Field Sales, and Accounting and adding Manufacturing, CRM, or D2C E-Commerce later.
+* **Does TxG ERP support multi-level BOM, subcontracted manufacturing, and multiple warehouses?** Yes. It supports multi-level BOMs, MRP shortage checks, raw-material lot reservation, in-house work orders and outsourced subcontracting orders, QC checklists, scrap and rework tracking, and batch costing across multiple warehouses and bin cards.
 * **How does live GPS field sales-rep tracking work on mobile?** Reps use the mobile app to check in at outlets with verified GPS coordinates, discover nearby retailers, onboard new outlets, submit visit reports, and place live B2B orders on site while managers track routes and orders in real time.
-* **Is business data hosted on a shared server or a dedicated environment?** Every deployment runs on a dedicated single-tenant cloud instance with an isolated database, role-based access control (RBAC), and complete audit logs.
-* **Can existing masters and opening balances be migrated from Tally or spreadsheets?** Yes. The Tecnolynx onboarding team assists with migrating item masters, vendor and customer lists, BOMs, warehouse opening stock, and ledger opening balances from Tally or Excel.
+* **Can existing masters and opening balances be migrated from current accounting software or spreadsheets?** Yes. The Tecnolynx onboarding team assists with migrating item masters, vendor and customer lists, BOMs, warehouse opening stock, and ledger opening balances from existing accounting software or Excel spreadsheets.
 
 ## Services
 

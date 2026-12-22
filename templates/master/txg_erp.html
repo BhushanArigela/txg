@@ -24,9 +24,9 @@
             "@type": "WebPage",
             "@id": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}#webpage",
             "url": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}",
-            "name": "TxG ERP | Dedicated Manufacturing, Distribution & Indian GST ERP by Tecnolynx",
-            "description": "Dedicated ERP built for Indian manufacturing and distribution. Connects procurement, inventory, BOM and job-work manufacturing, live GPS field sales tracking, CRM, D2C e-commerce, B2B distribution, and double-entry Indian GST accounting on a dedicated single-tenant cloud.",
-            "inLanguage": "en-IN",
+            "name": "TxG ERP | Dedicated Manufacturing, Distribution & Accounting ERP by Tecnolynx",
+            "description": "ERP built for global manufacturing and distribution. Connects procurement, inventory, BOM and subcontracted manufacturing, live GPS field sales tracking, CRM, D2C e-commerce, B2B distribution, and double-entry operational accounting.",
+            "inLanguage": "en",
             "isPartOf": {
                 "@type": "WebSite",
                 "name": "Tecnolynx",
@@ -47,7 +47,6 @@
                     "#txg-erp-hero h1",
                     "#txg-erp-hero p",
                     "#operational-disconnect h2",
-                    "#deployment-scope h2",
                     "#txg-erp-faq h2",
                     "#txg-erp-faq summary"
                 ]
@@ -85,9 +84,9 @@
             "url": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}",
             "applicationCategory": "BusinessApplication",
             "applicationSubCategory": "Enterprise Resource Planning (ERP)",
-            "operatingSystem": "Web, Dedicated Single-Tenant Cloud, Mobile App",
-            "inLanguage": "en-IN",
-            "description": "TxG ERP is a dedicated single-tenant ERP platform built by Tecnolynx for Indian manufacturing and distribution businesses. It unifies procurement, multi-warehouse inventory, multi-level BOM and job-work manufacturing, quality control and batch costing, live GPS field sales-rep tracking, CRM, D2C e-commerce, B2B distribution, and double-entry Indian GST accounting.",
+            "operatingSystem": "Web, Cloud, Mobile App",
+            "inLanguage": "en",
+            "description": "TxG ERP is an ERP platform built by Tecnolynx for global manufacturing and distribution businesses. It unifies procurement, multi-warehouse inventory, multi-level BOM and subcontracted manufacturing, quality control and batch costing, live GPS field sales-rep tracking, CRM, D2C e-commerce, B2B distribution, and double-entry operational accounting.",
             "image": "{{ request.scheme }}://{{ request.get_host }}{% static 'img/desktop.webp' %}",
             "screenshot": [
                 {
@@ -98,12 +97,12 @@
                 {
                     "@type": "ImageObject",
                     "url": "{{ request.scheme }}://{{ request.get_host }}{% static 'img/manufacturing.webp' %}",
-                    "caption": "TxG ERP Manufacturing Production Orders, BOM, Job-Work Challan, and Batch Costing"
+                    "caption": "TxG ERP Manufacturing Production Orders, BOM, Subcontracting Orders, and Batch Costing"
                 },
                 {
                     "@type": "ImageObject",
                     "url": "{{ request.scheme }}://{{ request.get_host }}{% static 'img/accounts.webp' %}",
-                    "caption": "TxG ERP Operational Accounting and Indian GST Reconciliation"
+                    "caption": "TxG ERP Operational Accounting and Financial Reconciliation"
                 },
                 {
                     "@type": "ImageObject",
@@ -118,27 +117,22 @@
             ],
             "audience": {
                 "@type": "BusinessAudience",
-                "audienceType": "Indian Manufacturing and Distribution Businesses",
-                "geographicArea": {
-                    "@type": "Country",
-                    "name": "India"
-                }
+                "audienceType": "Global Manufacturing and Distribution Businesses"
             },
             "featureList": [
                 "Procurement: Material indents, vendor quotes, purchase orders, and rate contracts",
                 "Inventory & Warehousing: GRN and gate entry, raw-material lot and batch tracking, bin cards, and multi-warehouse visibility",
-                "Manufacturing & Quality: Multi-level BOM, MRP run, material reservation, production work orders, work centres, in-house and outsourced job-work challans, WIP tracking, QC checklists, scrap and rework, and batch costing",
+                "Manufacturing & Quality: Multi-level BOM, MRP run, material reservation, production work orders, work centres, in-house and subcontracted work orders, WIP tracking, QC checklists, scrap and rework, and batch costing",
                 "Field Sales & Mobile Operations: Live GPS sales-rep tracking and check-in, nearby outlet discovery, on-site retailer onboarding and visit reports, and checked-in B2B order submission",
-                "Operational Accounting & Indian GST: Double-entry general ledger and journals, Day Book, stock valuations, P&L, Trial Balance, Balance Sheet, GSTR-1 export (JSON, Excel, CSV), GSTR-2B reconciliation, Rule 37 / 37A ITC tracking, and Job-Work ITC-04 support",
+                "Operational Accounting & Financial Reporting: Double-entry general ledger and journals, Day Book, AR and AP sub-ledgers, bank reconciliation, stock valuations, P&L, Trial Balance, Balance Sheet, and tax-ready exports (JSON, Excel, CSV)",
                 "CRM: Lead capture, clear ownership, follow-up activity timeline, and on-site visit scheduling",
                 "D2C E-Commerce & B2B Distribution: Live-stock D2C storefront (OTP login, cart, wishlist, promo codes, wallet, returns and exchanges) alongside B2B distributor and retailer onboarding, custom price cards, distributor stock, shipment receipts, and credit-ledger payment allocation",
-                "Deployment & Governance: Dedicated single-tenant cloud instance and isolated database, role-based access control (RBAC), and complete system audit logs"
+                "Governance & Security: Role-based access control (RBAC) and complete system audit logs"
             ],
             "offers": {
                 "@type": "Offer",
-                "name": "One-Time License + Annual Maintenance (AMC)",
-                "description": "One-time software license with Annual Maintenance (AMC) for ongoing technical support, updates, and dedicated single-tenant cloud upkeep, scoped to modules, branches, and workflows without compounding per-user monthly subscription fees.",
-                "priceCurrency": "INR",
+                "name": "One-Time License + Annual Support & Maintenance",
+                "description": "One-time software license with Annual Support & Maintenance for ongoing technical support, updates, and platform upkeep, scoped to modules, branches, and workflows without compounding per-user monthly subscription fees.",
                 "availability": "https://schema.org/InStock",
                 "url": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:contact' %}?source=txg_erp#contact-hub"
             },
@@ -184,7 +178,7 @@
                     "@type": "ListItem",
                     "position": 4,
                     "name": "Manufacture",
-                    "description": "Execute in-house work orders and outsourced job-work challans across factory work centres with live WIP visibility."
+                    "description": "Execute in-house work orders and outsourced subcontracting orders across factory work centres with live WIP visibility."
                 },
                 {
                     "@type": "ListItem",
@@ -196,13 +190,13 @@
                     "@type": "ListItem",
                     "position": 6,
                     "name": "Sell & Fulfil",
-                    "description": "Manage field sales orders and mobile check-ins, allocate finished stock, and generate e-way bills, delivery challans, and GST tax invoices."
+                    "description": "Manage field sales orders and mobile check-ins, allocate finished stock, and generate delivery notes, dispatch records, and tax invoices."
                 },
                 {
                     "@type": "ListItem",
                     "position": 7,
                     "name": "Account & Report",
-                    "description": "Automatically post operational transactions into double-entry GL, AR and AP ledgers, balance sheet, P&L, and GST returns including GSTR-1 and GSTR-3B."
+                    "description": "Automatically post operational transactions into double-entry GL, AR and AP ledgers, balance sheet, P&L, and audit-ready financial reports."
                 }
             ]
         },
@@ -210,30 +204,30 @@
             "@type": "FAQPage",
             "@id": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}#faq",
             "url": "{{ request.scheme }}://{{ request.get_host }}{% url 'master:txg_erp' %}#txg-erp-faq",
-            "inLanguage": "en-IN",
+            "inLanguage": "en",
             "mainEntity": [
                 {
                     "@type": "Question",
-                    "name": "How is TxG ERP different from running Tally alongside Excel sheets and WhatsApp?",
+                    "name": "How is TxG ERP different from running disconnected accounting tools alongside spreadsheets and chat apps?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "TxG ERP connects procurement, multi-warehouse inventory, BOM and job-work manufacturing, live GPS field sales, D2C and B2B orders, and double-entry Indian GST accounting in one database. Instead of reconciling separate billing tools, spreadsheets, and phone updates at the end of the day, every operational entry updates stock and financial ledgers automatically."
+                        "text": "TxG ERP connects procurement, multi-warehouse inventory, BOM and subcontracted manufacturing, live GPS field sales, D2C and B2B orders, and double-entry operational accounting in one database. Instead of reconciling separate billing tools, spreadsheets, and phone updates at the end of the day, every operational entry updates stock and financial ledgers automatically."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "Does TxG ERP handle Indian GST filings, GSTR-2B reconciliation, and Job-Work ITC-04?",
+                    "name": "Does TxG ERP handle double-entry accounting, reconciliation, and tax-ready reporting?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Yes. TxG ERP is built natively for Indian GST compliance. It supports GSTR-1 exports in JSON, Excel, and CSV formats, GSTR-2B purchase reconciliation, Rule 37 and Rule 37A ITC tracking, Job-Work ITC-04 reporting, e-way bills, and automated double-entry posting into Day Book, P&L, Trial Balance, and Balance Sheet."
+                        "text": "Yes. TxG ERP includes a full double-entry general ledger with automated posting into Day Book, AR and AP ledgers, bank reconciliation, stock valuations, P&L, Trial Balance, and Balance Sheet, along with structured exports (JSON, Excel, CSV) to support regional tax filings."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "How does the One-Time License plus Annual Maintenance (AMC) pricing model work?",
+                    "name": "How does the One-Time License plus Annual Support & Maintenance pricing model work?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "You pay a one-time software license fee scoped to the modules, branches, and workflows your business needs, followed by an Annual Maintenance Contract (AMC) for ongoing technical support, updates, and dedicated cloud upkeep. Unlike typical SaaS ERPs, you are not locked into compounding per-user monthly subscription fees as your team grows."
+                        "text": "You pay a one-time software license fee scoped to the modules, branches, and workflows your business needs, followed by an Annual Support & Maintenance plan for ongoing technical support, updates, and platform upkeep. Unlike typical SaaS ERPs, you are not locked into compounding per-user monthly subscription fees as your team grows."
                     }
                 },
                 {
@@ -241,15 +235,15 @@
                     "name": "Can we start with selected modules and add others later?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Yes. TxG ERP is modular on a single shared backbone. Many businesses start with core modules such as Inventory, Field Sales, and GST Accounting, and activate Manufacturing, CRM, or D2C E-Commerce in later phases without migrating data or switching platforms."
+                        "text": "Yes. TxG ERP is modular on a single shared backbone. Many businesses start with core modules such as Inventory, Field Sales, and Accounting, and activate Manufacturing, CRM, or D2C E-Commerce in later phases without migrating data or switching platforms."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "Does TxG ERP support multi-level BOM, subcontracted job-work, and multiple warehouses?",
+                    "name": "Does TxG ERP support multi-level BOM, subcontracted manufacturing, and multiple warehouses?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Yes. You can configure multi-level Bills of Materials (BOM), run MRP shortage checks, reserve raw-material lots, track in-house factory work orders alongside outsourced job-work challans, record QC checklists and scrap or rework, and roll up actual batch costs across multiple warehouses and bin cards."
+                        "text": "Yes. You can configure multi-level Bills of Materials (BOM), run MRP shortage checks, reserve raw-material lots, track in-house factory work orders alongside outsourced subcontracting orders, record QC checklists and scrap or rework, and roll up actual batch costs across multiple warehouses and bin cards."
                     }
                 },
                 {
@@ -262,18 +256,10 @@
                 },
                 {
                     "@type": "Question",
-                    "name": "Is our business data hosted on a shared server or a dedicated environment?",
+                    "name": "Can we migrate existing masters and opening balances from our current accounting software or spreadsheets?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Every TxG ERP deployment runs on a dedicated single-tenant cloud instance with an isolated database exclusively for your company. Your operational and financial data is never co-mingled with other businesses, and access is governed by department-level role-based access control (RBAC) and full audit logs."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Can we migrate existing masters and opening balances from Tally or spreadsheets?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. During onboarding, the Tecnolynx implementation team assists with importing your item masters, vendor and customer lists, BOMs, warehouse opening stock, and ledger opening balances from Tally or Excel so your team can transition cleanly without losing historical continuity."
+                        "text": "Yes. During onboarding, the Tecnolynx implementation team assists with importing your item masters, vendor and customer lists, BOMs, warehouse opening stock, and ledger opening balances from existing accounting software or Excel spreadsheets so your team can transition cleanly without losing historical continuity."
                     }
                 }
             ]
@@ -301,7 +287,7 @@
 
             <!-- Subheadline (2 lines max, muted dark gray) -->
             <p class="mt-5 sm:mt-6 mx-auto text-base sm:text-lg lg:text-xl font-normal leading-relaxed text-slate-600 max-w-[62ch]">
-                Replace disconnected spreadsheets, untracked field reps, and fragmented reports with a dedicated ERP built for Indian manufacturing and distribution.
+                Replace disconnected spreadsheets, untracked field reps, and fragmented reports with a dedicated ERP built for manufacturing and distribution.
             </p>
 
             <!-- Primary Action Button -->
@@ -318,9 +304,9 @@
                     Live GPS Sales-Rep Tracking
                 </a>
                 <span class="hidden sm:inline mx-2 text-slate-300" aria-hidden="true">|</span>
-                <span class="whitespace-nowrap">One-Time License + AMC</span>
+                <span class="whitespace-nowrap">BOM &amp; Production Control</span>
                 <span class="hidden sm:inline mx-2 text-slate-300" aria-hidden="true">|</span>
-                <span class="whitespace-nowrap">India GST-Native</span>
+                <span class="whitespace-nowrap">D2C &amp; B2B Distribution</span>
             </div>
         </div>
     </div>
@@ -625,7 +611,7 @@
                 </div>
                 <div class="hidden md:flex justify-center text-slate-300 text-base leading-none" aria-hidden="true">&rarr;</div>
                 <div class="font-medium text-slate-900 bg-white/80 md:bg-white md:border-l md:border-[#E2E8F0] p-3.5 md:p-0 md:pl-6 md:py-5 rounded-lg md:rounded-none">
-                    <span class="text-slate-300 text-base leading-none md:hidden mr-1.5" aria-hidden="true">&rarr;</span>Real-time work orders, stage routing, and job-work challans.
+                    <span class="text-slate-300 text-base leading-none md:hidden mr-1.5" aria-hidden="true">&rarr;</span>Real-time work orders, stage routing, and subcontracting orders.
                 </div>
             </div>
 
@@ -670,7 +656,7 @@
                 </div>
                 <div class="hidden md:flex justify-center text-slate-300 text-base leading-none" aria-hidden="true">&rarr;</div>
                 <div class="font-medium text-slate-900 bg-white/80 md:bg-white md:border-l md:border-[#E2E8F0] p-3.5 md:p-0 md:pl-6 md:py-5 rounded-lg md:rounded-none">
-                    <span class="text-slate-300 text-base leading-none md:hidden mr-1.5" aria-hidden="true">&rarr;</span>Operational entries flow straight into double-entry GL and GST returns.
+                    <span class="text-slate-300 text-base leading-none md:hidden mr-1.5" aria-hidden="true">&rarr;</span>Operational entries flow straight into double-entry GL and financial reports.
                 </div>
             </div>
         </div>
@@ -832,7 +818,7 @@
                         <h3 class="text-base font-bold text-white">Manufacturing</h3>
                     </div>
                     <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
-                        BOM, material planning, reservations, work orders, work centres, in-house &amp; outsourced job-work, WIP, QC, rework, costing, and finished-goods handover.
+                        BOM, material planning, reservations, work orders, work centres, in-house &amp; outsourced subcontracting, WIP, QC, rework, costing, and finished-goods handover.
                     </p>
                 </div>
 
@@ -880,14 +866,14 @@
                     </p>
                 </div>
 
-                <!-- 08 Accounting & Indian GST -->
+                <!-- 08 Accounting & Finance -->
                 <div class="group p-7 sm:p-8 border-b border-slate-800 transition-colors hover:bg-[#16223B]">
                     <div class="flex items-baseline gap-3">
                         <span class="text-xs font-bold tabular-nums text-slate-500 group-hover:text-[#38BDF8] transition-colors">08</span>
-                        <h3 class="text-base font-bold text-white">Accounting &amp; Indian GST</h3>
+                        <h3 class="text-base font-bold text-white">Accounting &amp; Finance</h3>
                     </div>
                     <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
-                        Double-entry accounting, general ledger, financial reports, bank reconciliation, and India-focused GST preparation &amp; reconciliation.
+                        Double-entry accounting, general ledger, financial reports, bank reconciliation, and tax-ready reporting &amp; exports.
                     </p>
                 </div>
 
@@ -1098,7 +1084,7 @@
                         Production built around how your factory actually runs.
                     </h2>
                     <p class="text-base sm:text-lg font-normal leading-relaxed text-slate-600">
-                        Stop leaking margins to spreadsheet schedules and untracked job-work. TxG ERP gives you stage-by-stage control from BOM to finished-goods handover.
+                        Stop leaking margins to spreadsheet schedules and untracked subcontracting. TxG ERP gives you stage-by-stage control from BOM to finished-goods handover.
                     </p>
                 </div>
 
@@ -1106,7 +1092,7 @@
                 <div class="grid grid-cols-2 gap-2.5">
                     <div class="rounded-lg border border-slate-200 bg-white px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800">Production Orders</div>
                     <div class="rounded-lg border border-slate-200 bg-white px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800">BOM &amp; Reserve</div>
-                    <div class="rounded-lg border border-slate-200 bg-white px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800">Job-Work Challan</div>
+                    <div class="rounded-lg border border-slate-200 bg-white px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800">Subcontracting Orders</div>
                     <div class="rounded-lg border border-slate-200 bg-white px-4 py-3 text-xs sm:text-sm font-semibold text-slate-800">Batch Costing</div>
                 </div>
             </div>
@@ -1143,38 +1129,38 @@
 </script>
 
 <!-- =========================================================================
-     SECTION 6: ACCOUNTING & INDIAN GST (LIGHT THEME + REVERSED 60/40 SPLIT)
+     SECTION 6: ACCOUNTING & FINANCE (LIGHT THEME + REVERSED 60/40 SPLIT)
    ========================================================================= -->
 <section id="deep-dive-accounting" class="relative bg-white py-12 sm:py-24 border-b border-slate-200/80">
     <div class="mx-auto max-w-[92rem] px-6 sm:px-10 lg:px-14">
         <div class="grid gap-10 lg:grid-cols-[0.9fr_1.35fr] lg:gap-12 items-center">
 
-            <!-- Left Side (40%): Tight Copy + CA / CFO Proof Grid -->
+            <!-- Left Side (40%): Tight Copy + Finance Proof Grid -->
             <div class="space-y-7">
                 <div class="space-y-4">
                     <h2 class="text-3xl sm:text-4xl lg:text-[2.5rem] font-extrabold tracking-[-0.02em] text-slate-900 leading-[1.15]">
-                        Operational accounting, built for Indian GST.
+                        Operational accounting, connected to every transaction.
                     </h2>
                     <p class="text-base sm:text-lg font-normal leading-relaxed text-slate-600">
-                        Stop stitching together spreadsheets at month-end. Every purchase, job-work challan, and sale flows directly into your double-entry ledger and GST filings.
+                        Stop stitching together spreadsheets at month-end. Every purchase, production order, and sale flows directly into your double-entry ledger and financial statements.
                     </p>
                 </div>
 
                 <!-- 2x3 Hairline Spec Grid (Zero Boxes, Zero Icons) -->
                 <div class="grid grid-cols-2 border-t border-[#E2E8F0] text-xs sm:text-sm font-medium text-slate-700">
                     <div class="py-3.5 pr-4 border-b border-[#E2E8F0]">Double-Entry GL &amp; Journals</div>
-                    <div class="py-3.5 pl-4 border-b border-[#E2E8F0]">P&amp;L, Trial Balance &amp; BS</div>
-                    <div class="py-3.5 pr-4 border-b border-[#E2E8F0]">GSTR-1 (JSON, Excel, CSV)</div>
-                    <div class="py-3.5 pl-4 border-b border-[#E2E8F0]">GSTR-2B Reconciliation</div>
-                    <div class="py-3.5 pr-4 border-b border-[#E2E8F0]">Rule 37 / 37A ITC Tracking</div>
-                    <div class="py-3.5 pl-4 border-b border-[#E2E8F0]">Job-Work ITC-04 Support</div>
+                    <div class="py-3.5 pl-4 border-b border-[#E2E8F0]">P&amp;L, Trial Balance &amp; Balance Sheet</div>
+                    <div class="py-3.5 pr-4 border-b border-[#E2E8F0]">AR &amp; AP Sub-Ledgers</div>
+                    <div class="py-3.5 pl-4 border-b border-[#E2E8F0]">Bank Reconciliation</div>
+                    <div class="py-3.5 pr-4 border-b border-[#E2E8F0]">Stock Valuation &amp; COGS</div>
+                    <div class="py-3.5 pl-4 border-b border-[#E2E8F0]">Tax-Ready Exports (JSON, Excel, CSV)</div>
                 </div>
             </div>
 
             <!-- Right Side (60%): Docked Light Top View-Switcher + Flat Dashboard Frame -->
             <div id="acct-showcase-card" class="overflow-hidden rounded-xl border border-slate-200 bg-white">
                 <!-- Docked Light Segmented Tab Bar -->
-                <div class="flex flex-nowrap items-center gap-1 overflow-x-auto border-b border-slate-200 bg-[#F8FAFC] px-3 py-2" role="tablist" aria-label="Accounting and GST views">
+                <div class="flex flex-nowrap items-center gap-1 overflow-x-auto border-b border-slate-200 bg-[#F8FAFC] px-3 py-2" role="tablist" aria-label="Accounting and finance views">
                     <button type="button" role="tab" aria-selected="true" data-acct-src="{% static 'img/accounts.webp' %}" class="acct-tab-btn shrink-0 whitespace-nowrap cursor-pointer rounded-md bg-[#075da2] px-3 py-1.5 text-xs font-semibold text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2]">
                         Dashboard
                     </button>
@@ -1184,9 +1170,6 @@
                     <button type="button" role="tab" aria-selected="false" data-acct-src="{% static 'img/stock-valuation.webp' %}" class="acct-tab-btn shrink-0 whitespace-nowrap cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium text-slate-600 hover:text-slate-900 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2]">
                         Stock Valuations
                     </button>
-                    <button type="button" role="tab" aria-selected="false" data-acct-src="{% static 'img/gst.webp' %}" class="acct-tab-btn shrink-0 whitespace-nowrap cursor-pointer rounded-md px-3 py-1.5 text-xs font-medium text-slate-600 hover:text-slate-900 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2]">
-                        GST Filings
-                    </button>
                 </div>
 
                 <!-- Flat 0° Tilt Dashboard Image -->
@@ -1194,7 +1177,7 @@
                     <img
                         id="acct-screen-img"
                         src="{% static 'img/accounts.webp' %}"
-                        alt="TxG ERP Operational Accounting and Indian GST Reconciliation"
+                        alt="TxG ERP Operational Accounting and Financial Reconciliation"
                         width="1600"
                         height="1000"
                         loading="lazy"
@@ -1416,96 +1399,6 @@
 </section>
 
 <!-- =========================================================================
-     SECTION 10: DEPLOYMENT & COMMERCIALS (UNIFIED 2-PILLAR CONTAINER)
-   ========================================================================= -->
-<section id="deployment-scope" class="relative bg-[#F8FAFC] py-12 sm:py-24 border-b border-slate-200/80">
-    <div class="mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
-        <!-- Top Header: Tight Asymmetric Split (55% Left / 45% Right, No Eyebrow) -->
-        <div class="grid gap-6 lg:grid-cols-[1.22fr_1fr] lg:gap-12 lg:items-center">
-            <h2 class="text-3xl sm:text-4xl lg:text-[2.5rem] font-extrabold tracking-[-0.02em] text-slate-900 leading-[1.15]">
-                A dedicated ERP environment for your business.
-            </h2>
-            <p class="text-base sm:text-lg font-normal leading-relaxed text-slate-600">
-                No shared multi-tenant servers and no runaway per-user subscription fees. Discuss deployment and commercial scope based on your operational requirements.
-            </p>
-        </div>
-
-        <!-- Unified 2-Pillar Spec Container -->
-        <div class="mt-10 rounded-xl border border-[#E2E8F0] bg-white overflow-hidden">
-            <div class="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-[#E2E8F0]">
-
-                <!-- Left Half: 01 Dedicated Single-Tenant Cloud -->
-                <div class="p-7 sm:p-9 space-y-6">
-                    <div class="space-y-2">
-                        <div class="flex items-baseline gap-3">
-                            <span class="text-xs font-bold tabular-nums text-[#075da2]">01</span>
-                            <h3 class="text-lg font-bold text-slate-900">Dedicated Single-Tenant Cloud</h3>
-                        </div>
-                        <p class="text-sm leading-relaxed text-slate-600">
-                            Your own isolated application and database environment, never shared with other companies.
-                        </p>
-                    </div>
-
-                    <div class="border-t border-[#E2E8F0] divide-y divide-[#E2E8F0]">
-                        <div class="py-3.5">
-                            <p class="text-sm font-bold text-slate-900">Data Isolation</p>
-                            <p class="mt-0.5 text-sm text-slate-600">Dedicated cloud instance and database.</p>
-                        </div>
-                        <div class="py-3.5">
-                            <p class="text-sm font-bold text-slate-900">Access Governance</p>
-                            <p class="mt-0.5 text-sm text-slate-600">Role-based access control (RBAC) across every department.</p>
-                        </div>
-                        <div class="py-3.5">
-                            <p class="text-sm font-bold text-slate-900">Full Accountability</p>
-                            <p class="mt-0.5 text-sm text-slate-600">Complete system audit logs and activity tracking.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right Half: 02 One-Time License + Annual Maintenance (AMC) -->
-                <div class="p-7 sm:p-9 space-y-6">
-                    <div class="space-y-2">
-                        <div class="flex items-baseline gap-3">
-                            <span class="text-xs font-bold tabular-nums text-[#075da2]">02</span>
-                            <h3 class="text-lg font-bold text-slate-900">One-Time License + Annual Maintenance (AMC)</h3>
-                        </div>
-                        <p class="text-sm leading-relaxed text-slate-600">
-                            Predictable software ownership built for long-term manufacturing and distribution.
-                        </p>
-                    </div>
-
-                    <div class="border-t border-[#E2E8F0] divide-y divide-[#E2E8F0]">
-                        <div class="py-3.5">
-                            <p class="text-sm font-bold text-slate-900">One-Time License</p>
-                            <p class="mt-0.5 text-sm text-slate-600">Own your deployment without compounding monthly seat taxes.</p>
-                        </div>
-                        <div class="py-3.5">
-                            <p class="text-sm font-bold text-slate-900">Annual Maintenance (AMC)</p>
-                            <p class="mt-0.5 text-sm text-slate-600">Ongoing technical support, updates, and cloud upkeep.</p>
-                        </div>
-                        <div class="py-3.5">
-                            <p class="text-sm font-bold text-slate-900">Scoped to Your Footprint</p>
-                            <p class="mt-0.5 text-sm text-slate-600">Commercials tailored to your modules, branches, and workflows.</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Quiet Bottom Action Strip -->
-            <div class="bg-[#F8FAFC] border-t border-[#E2E8F0] px-7 sm:px-9 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-                <p class="text-sm font-medium text-slate-600">
-                    Want to map out server sizing, migration, and licensing for your team?
-                </p>
-                <a href="{% url 'master:contact' %}?source=txg_erp_deployment#contact-hub" class="inline-flex items-center gap-1.5 text-sm font-bold text-[#075da2] hover:text-[#043a66] transition-colors shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2] rounded-sm">
-                    Discuss Deployment &amp; Scope &rarr;
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- =========================================================================
      SECTION 11: FINAL CTA BANNER (FULL-BLEED SOLID TXG BLUE SECTION)
    ========================================================================= -->
 <section id="txg-erp-cta" class="relative bg-[#075da2] py-12 sm:py-20 lg:py-24">
@@ -1552,31 +1445,31 @@
         <div class="mt-10 sm:mt-12 rounded-xl border border-[#E2E8F0] bg-white divide-y divide-[#E2E8F0] overflow-hidden">
             <details name="txg-erp-faq" open class="group">
                 <summary class="list-none [&::-webkit-details-marker]:hidden flex items-center justify-between gap-4 px-6 sm:px-8 py-5 min-h-[56px] text-left cursor-pointer text-sm sm:text-base font-bold text-slate-900 hover:bg-slate-50/70 transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#075da2]">
-                    <span>How is TxG ERP different from running Tally alongside Excel sheets and WhatsApp?</span>
+                    <span>How is TxG ERP different from running disconnected accounting tools alongside spreadsheets and chat apps?</span>
                     <span class="shrink-0 flex h-7 w-7 items-center justify-center rounded-full border border-slate-200 text-slate-600 transition-transform duration-200 group-open:rotate-45 group-open:border-[#075da2] group-open:text-[#075da2]" aria-hidden="true">+</span>
                 </summary>
                 <div class="px-6 sm:px-8 pb-6 pt-1 pr-14 sm:pr-16 text-sm sm:text-base leading-relaxed text-slate-600">
-                    TxG ERP connects procurement, multi-warehouse inventory, BOM and job-work manufacturing, live GPS field sales, D2C and B2B orders, and double-entry Indian GST accounting in one database. Instead of reconciling separate billing tools, spreadsheets, and phone updates at the end of the day, every operational entry updates stock and financial ledgers automatically.
+                    TxG ERP connects procurement, multi-warehouse inventory, BOM and subcontracted manufacturing, live GPS field sales, D2C and B2B orders, and double-entry operational accounting in one database. Instead of reconciling separate billing tools, spreadsheets, and phone updates at the end of the day, every operational entry updates stock and financial ledgers automatically.
                 </div>
             </details>
 
             <details name="txg-erp-faq" class="group">
                 <summary class="list-none [&::-webkit-details-marker]:hidden flex items-center justify-between gap-4 px-6 sm:px-8 py-5 min-h-[56px] text-left cursor-pointer text-sm sm:text-base font-bold text-slate-900 hover:bg-slate-50/70 transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#075da2]">
-                    <span>Does TxG ERP handle Indian GST filings, GSTR-2B reconciliation, and Job-Work ITC-04?</span>
+                    <span>Does TxG ERP handle double-entry accounting, reconciliation, and tax-ready reporting?</span>
                     <span class="shrink-0 flex h-7 w-7 items-center justify-center rounded-full border border-slate-200 text-slate-600 transition-transform duration-200 group-open:rotate-45 group-open:border-[#075da2] group-open:text-[#075da2]" aria-hidden="true">+</span>
                 </summary>
                 <div class="px-6 sm:px-8 pb-6 pt-1 pr-14 sm:pr-16 text-sm sm:text-base leading-relaxed text-slate-600">
-                    Yes. TxG ERP is built natively for Indian GST compliance. It supports GSTR-1 exports in JSON, Excel, and CSV formats, GSTR-2B purchase reconciliation, Rule 37 and Rule 37A ITC tracking, Job-Work ITC-04 reporting, e-way bills, and automated double-entry posting into Day Book, P&amp;L, Trial Balance, and Balance Sheet.
+                    Yes. TxG ERP includes a full double-entry general ledger with automated posting into Day Book, AR and AP ledgers, bank reconciliation, stock valuations, P&amp;L, Trial Balance, and Balance Sheet, along with structured exports (JSON, Excel, CSV) to support regional tax filings.
                 </div>
             </details>
 
             <details name="txg-erp-faq" class="group">
                 <summary class="list-none [&::-webkit-details-marker]:hidden flex items-center justify-between gap-4 px-6 sm:px-8 py-5 min-h-[56px] text-left cursor-pointer text-sm sm:text-base font-bold text-slate-900 hover:bg-slate-50/70 transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#075da2]">
-                    <span>How does the One-Time License plus Annual Maintenance (AMC) pricing model work?</span>
+                    <span>How does the One-Time License plus Annual Support &amp; Maintenance pricing model work?</span>
                     <span class="shrink-0 flex h-7 w-7 items-center justify-center rounded-full border border-slate-200 text-slate-600 transition-transform duration-200 group-open:rotate-45 group-open:border-[#075da2] group-open:text-[#075da2]" aria-hidden="true">+</span>
                 </summary>
                 <div class="px-6 sm:px-8 pb-6 pt-1 pr-14 sm:pr-16 text-sm sm:text-base leading-relaxed text-slate-600">
-                    You pay a one-time software license fee scoped to the modules, branches, and workflows your business needs, followed by an Annual Maintenance Contract (AMC) for ongoing technical support, updates, and dedicated cloud upkeep. Unlike typical SaaS ERPs, you are not locked into compounding per-user monthly subscription fees as your team grows.
+                    You pay a one-time software license fee scoped to the modules, branches, and workflows your business needs, followed by an Annual Support &amp; Maintenance plan for ongoing technical support, updates, and platform upkeep. Unlike typical SaaS ERPs, you are not locked into compounding per-user monthly subscription fees as your team grows.
                 </div>
             </details>
 
@@ -1586,17 +1479,17 @@
                     <span class="shrink-0 flex h-7 w-7 items-center justify-center rounded-full border border-slate-200 text-slate-600 transition-transform duration-200 group-open:rotate-45 group-open:border-[#075da2] group-open:text-[#075da2]" aria-hidden="true">+</span>
                 </summary>
                 <div class="px-6 sm:px-8 pb-6 pt-1 pr-14 sm:pr-16 text-sm sm:text-base leading-relaxed text-slate-600">
-                    Yes. TxG ERP is modular on a single shared backbone. Many businesses start with core modules such as Inventory, Field Sales, and GST Accounting, and activate Manufacturing, CRM, or D2C E-Commerce in later phases without migrating data or switching platforms.
+                    Yes. TxG ERP is modular on a single shared backbone. Many businesses start with core modules such as Inventory, Field Sales, and Accounting, and activate Manufacturing, CRM, or D2C E-Commerce in later phases without migrating data or switching platforms.
                 </div>
             </details>
 
             <details name="txg-erp-faq" class="group">
                 <summary class="list-none [&::-webkit-details-marker]:hidden flex items-center justify-between gap-4 px-6 sm:px-8 py-5 min-h-[56px] text-left cursor-pointer text-sm sm:text-base font-bold text-slate-900 hover:bg-slate-50/70 transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#075da2]">
-                    <span>Does TxG ERP support multi-level BOM, subcontracted job-work, and multiple warehouses?</span>
+                    <span>Does TxG ERP support multi-level BOM, subcontracted manufacturing, and multiple warehouses?</span>
                     <span class="shrink-0 flex h-7 w-7 items-center justify-center rounded-full border border-slate-200 text-slate-600 transition-transform duration-200 group-open:rotate-45 group-open:border-[#075da2] group-open:text-[#075da2]" aria-hidden="true">+</span>
                 </summary>
                 <div class="px-6 sm:px-8 pb-6 pt-1 pr-14 sm:pr-16 text-sm sm:text-base leading-relaxed text-slate-600">
-                    Yes. You can configure multi-level Bills of Materials (BOM), run MRP shortage checks, reserve raw-material lots, track in-house factory work orders alongside outsourced job-work challans, record QC checklists and scrap or rework, and roll up actual batch costs across multiple warehouses and bin cards.
+                    Yes. You can configure multi-level Bills of Materials (BOM), run MRP shortage checks, reserve raw-material lots, track in-house factory work orders alongside outsourced subcontracting orders, record QC checklists and scrap or rework, and roll up actual batch costs across multiple warehouses and bin cards.
                 </div>
             </details>
 
@@ -1612,21 +1505,11 @@
 
             <details name="txg-erp-faq" class="group">
                 <summary class="list-none [&::-webkit-details-marker]:hidden flex items-center justify-between gap-4 px-6 sm:px-8 py-5 min-h-[56px] text-left cursor-pointer text-sm sm:text-base font-bold text-slate-900 hover:bg-slate-50/70 transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#075da2]">
-                    <span>Is our business data hosted on a shared server or a dedicated environment?</span>
+                    <span>Can we migrate existing masters and opening balances from our current accounting software or spreadsheets?</span>
                     <span class="shrink-0 flex h-7 w-7 items-center justify-center rounded-full border border-slate-200 text-slate-600 transition-transform duration-200 group-open:rotate-45 group-open:border-[#075da2] group-open:text-[#075da2]" aria-hidden="true">+</span>
                 </summary>
                 <div class="px-6 sm:px-8 pb-6 pt-1 pr-14 sm:pr-16 text-sm sm:text-base leading-relaxed text-slate-600">
-                    Every TxG ERP deployment runs on a dedicated single-tenant cloud instance with an isolated database exclusively for your company. Your operational and financial data is never co-mingled with other businesses, and access is governed by department-level role-based access control (RBAC) and full audit logs.
-                </div>
-            </details>
-
-            <details name="txg-erp-faq" class="group">
-                <summary class="list-none [&::-webkit-details-marker]:hidden flex items-center justify-between gap-4 px-6 sm:px-8 py-5 min-h-[56px] text-left cursor-pointer text-sm sm:text-base font-bold text-slate-900 hover:bg-slate-50/70 transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#075da2]">
-                    <span>Can we migrate existing masters and opening balances from Tally or spreadsheets?</span>
-                    <span class="shrink-0 flex h-7 w-7 items-center justify-center rounded-full border border-slate-200 text-slate-600 transition-transform duration-200 group-open:rotate-45 group-open:border-[#075da2] group-open:text-[#075da2]" aria-hidden="true">+</span>
-                </summary>
-                <div class="px-6 sm:px-8 pb-6 pt-1 pr-14 sm:pr-16 text-sm sm:text-base leading-relaxed text-slate-600">
-                    Yes. During onboarding, the Tecnolynx implementation team assists with importing your item masters, vendor and customer lists, BOMs, warehouse opening stock, and ledger opening balances from Tally or Excel so your team can transition cleanly without losing historical continuity.
+                    Yes. During onboarding, the Tecnolynx implementation team assists with importing your item masters, vendor and customer lists, BOMs, warehouse opening stock, and ledger opening balances from existing accounting software or Excel spreadsheets so your team can transition cleanly without losing historical continuity.
                 </div>
             </details>
         </div>
@@ -1829,8 +1712,8 @@
         {
             num: "04",
             name: "Manufacture",
-            desc: "Execute in-house work orders and outsourced job-work across configured factory stages with live WIP visibility.",
-            tags: ["Work Orders", "Work Centres", "Job-Work Challans", "WIP Tracking"],
+            desc: "Execute in-house work orders and outsourced subcontracting orders across configured factory stages with live WIP visibility.",
+            tags: ["Work Orders", "Work Centres", "Subcontracting Orders", "WIP Tracking"],
             inLabel: "Receives from Stage 03",
             inVal: "Approved BOM & reserved raw-material lots",
             liveVal: "Work-centre progress & subcontracted stock",
@@ -1851,22 +1734,22 @@
         {
             num: "06",
             name: "Sell & Fulfil",
-            desc: "Manage field sales orders, allocate finished stock, and generate e-way bills, delivery challans, and GST tax invoices.",
-            tags: ["Sales Orders", "Field Check-Ins", "Dispatch & E-Way Bill", "GST Invoicing"],
+            desc: "Manage field sales orders, allocate finished stock, and generate delivery notes, dispatch records, and tax invoices.",
+            tags: ["Sales Orders", "Field Check-Ins", "Dispatch & Delivery", "Tax Invoicing"],
             inLabel: "Receives from Stage 05",
             inVal: "QC-approved finished goods & batch pricing",
             liveVal: "Order fulfilment status, dispatch tracking & receivables",
             outLabel: "Hands off to Stage 07",
-            outVal: "Posted sales invoices, COGS & GST tax liabilities"
+            outVal: "Posted sales invoices, COGS & tax liabilities"
         },
         {
             num: "07",
             name: "Account & Report",
-            desc: "Post every operational transaction automatically into double-entry ledgers, payables, receivables, and GST-ready returns.",
-            tags: ["Double-Entry GL", "AR & AP Ledgers", "GSTR-1 & 3B", "Balance Sheet"],
+            desc: "Post every operational transaction automatically into double-entry ledgers, payables, receivables, and audit-ready financial reports.",
+            tags: ["Double-Entry GL", "AR & AP Ledgers", "Tax Exports", "Balance Sheet"],
             inLabel: "Receives from Stages 01–06",
             inVal: "GRN accruals, production costs & posted sales invoices",
-            liveVal: "Trial balance, cash flow & GST reconciliation",
+            liveVal: "Trial balance, cash flow & bank reconciliation",
             outLabel: "Feeds Executive & Audit View",
             outVal: "Audit-ready P&L, balance sheet & statutory filings"
         }
