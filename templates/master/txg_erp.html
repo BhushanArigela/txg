@@ -326,7 +326,7 @@
                     aria-selected="false"
                     aria-controls="hero-stage-mobile"
                     data-hero-view="mobile"
-                    class="hero-view-tab min-h-[38px] cursor-pointer rounded-full px-4 py-1.5 text-xs font-medium text-slate-500 hover:text-slate-800 transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2]"
+                    class="hero-view-tab min-h-[38px] cursor-pointer rounded-full px-4 py-1.5 text-xs font-medium text-slate-600 hover:text-slate-900 transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2]"
                 >
                     Field Sales App
                 </button>
@@ -498,7 +498,7 @@
             const active = tab.getAttribute('data-hero-view') === view;
             tab.setAttribute('aria-selected', active ? 'true' : 'false');
             tab.className = 'hero-view-tab min-h-[38px] cursor-pointer rounded-full px-4 py-1.5 text-xs transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075da2] ' +
-                (active ? 'bg-white font-semibold text-slate-900 shadow-xs ring-1 ring-slate-200/80' : 'font-medium text-slate-500 hover:text-slate-800');
+                (active ? 'bg-white font-semibold text-slate-900 shadow-xs ring-1 ring-slate-200/80' : 'font-medium text-slate-600 hover:text-slate-900');
         });
 
         if (!desktopMq.matches) {
@@ -1289,15 +1289,18 @@
 
         <!-- Middle Row: Wide CRM Interface (Flat 0° Tilt, 1px Border, No Dots) -->
         <figure class="mt-10 overflow-hidden rounded-xl border border-[#E2E8F0] ring-1 ring-slate-900/5 bg-white shadow-[0_24px_55px_-15px_rgba(15,23,42,0.08)]">
-            <img
-                src="{% static 'img/crm.webp' %}"
-                alt="TxG ERP CRM Lead Pipeline and Follow-Up Activity Timeline"
-                width="1600"
-                height="960"
-                loading="lazy"
-                decoding="async"
-                class="w-full h-auto block object-cover"
-            />
+            <picture>
+                <source media="(max-width: 767px)" srcset="{% static 'img/crm-mobile.webp' %}" type="image/webp" />
+                <img
+                    src="{% static 'img/crm.webp' %}"
+                    alt="TxG ERP CRM Lead Pipeline and Follow-Up Activity Timeline"
+                    width="1919"
+                    height="973"
+                    loading="lazy"
+                    decoding="async"
+                    class="w-full h-auto block object-cover"
+                />
+            </picture>
         </figure>
 
         <!-- Bottom Row: 4-Column Hairline Strip (Uniform 2-Line Rhythm) -->
