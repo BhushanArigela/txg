@@ -54,13 +54,13 @@
         "twitter_description": "Discover the innovative products and ERP solutions built by Tecnolynx to streamline your business operations."
     },
     "/products/txg-erp/": {
-        "title": "TxG ERP | Dedicated Manufacturing, Distribution & Indian GST ERP by Tecnolynx",
-        "description": "TxG ERP by Tecnolynx connects procurement, inventory, BOM & job-work manufacturing, live GPS field sales tracking, CRM, D2C & B2B distribution, and double-entry Indian GST accounting in a dedicated single-tenant cloud with a one-time license + AMC.",
-        "keywords": "TxG ERP, Tecnolynx ERP, Indian manufacturing ERP, distribution ERP India, GST native ERP, GSTR-1 GSTR-2B ITC-04 ERP, live GPS sales rep tracking app, BOM job-work manufacturing ERP, dedicated single-tenant cloud ERP, one-time license ERP India",
-        "og_title": "TxG ERP | One Connected ERP for Indian Manufacturing & Distribution",
-        "og_description": "Replace disconnected spreadsheets and untracked field reps with TxG ERP. Procurement, BOM manufacturing, live GPS field sales, D2C & B2B distribution, and Indian GST accounting on a dedicated single-tenant cloud.",
-        "twitter_title": "TxG ERP | Manufacturing, Field Sales & Indian GST ERP",
-        "twitter_description": "Dedicated single-tenant ERP for Indian manufacturing and distribution: BOM & job-work, live GPS sales-rep tracking, D2C & B2B inventory, and Indian GST accounting. One-time license + AMC."
+        "title": "TxG ERP | Manufacturing, Distribution & Accounting ERP by Tecnolynx",
+        "description": "TxG ERP by Tecnolynx connects procurement, multi-warehouse inventory, BOM & subcontracted manufacturing, live GPS field sales tracking, CRM, D2C & B2B distribution, and double-entry operational accounting in one platform.",
+        "keywords": "TxG ERP, Tecnolynx ERP, global manufacturing ERP, distribution ERP, BOM manufacturing ERP, subcontracting ERP, live GPS sales rep tracking app, D2C and B2B distribution ERP, double-entry accounting ERP, multi-warehouse inventory ERP",
+        "og_title": "TxG ERP | One Connected ERP for Manufacturing & Distribution",
+        "og_description": "Replace disconnected spreadsheets and untracked field reps with TxG ERP. Procurement, BOM & production control, live GPS field sales, D2C & B2B distribution, and double-entry accounting in one platform.",
+        "twitter_title": "TxG ERP | Manufacturing, Field Sales & Distribution ERP",
+        "twitter_description": "One connected ERP for global manufacturing and distribution: BOM & subcontracting, live GPS sales-rep tracking, D2C & B2B inventory, and double-entry accounting."
     },
     "/technologies/": {
         "title": "Technologies We Use | Tecnolynx",
